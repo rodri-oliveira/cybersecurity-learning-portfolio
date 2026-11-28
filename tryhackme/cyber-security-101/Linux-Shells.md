@@ -7,7 +7,7 @@
 
 ## 1. Objetivo e abordagem
 
-Este relatório registra os conhecimentos e **os testes efetivamente realizados** durante a sala *Linux Shells*, com atenção à compreensão da sintaxe, à investigação de erros e às aplicações em Segurança da Informação. Em vez de somente executar comandos para concluir as tarefas, o laboratório foi conduzido passo a passo: observar a saída, compreender o comportamento do shell, corrigir o problema e retestar.
+Reuni o que aprendi e os testes que fiz na sala *Linux Shells*. Observei a saída dos comandos, investiguei os erros e repeti os testes depois de corrigir os problemas.
 
 **Nota de ética:** não são publicadas flags, credenciais nem respostas diretas dos desafios. Caminhos de laboratório e exemplos ilustrativos são utilizados quando necessários para explicar o método.
 
@@ -70,7 +70,7 @@ ls -l first_script.sh
 ./first_script.sh
 ```
 
-- `nano`: editor de texto no terminal; foi utilizado para criar e ajustar scripts.
+- `nano`: editor de texto no terminal que usei para criar e ajustar scripts.
 - `chmod +x`: acrescenta permissão de execução às classes de usuário aplicáveis.
 - `ls -l`: permite verificar visualmente a presença do bit `x`.
 - `./`: executa um programa do diretório atual.
@@ -330,6 +330,6 @@ Porque valores embutidos no código podem ser lidos por quem tiver acesso ao arq
 
 ### Registro e escopo
 
-Este documento reflete os exercícios relatados e as saídas observadas durante a prática na sala *Linux Shells* do TryHackMe. Alguns trechos foram **reconstituídos ou sanitizados para publicação**; não devem ser confundidos com uma transcrição literal de todos os arquivos da máquina. Nenhuma flag ou credencial de laboratório foi incluída.
+Reuni neste relatório os exercícios que fiz e as saídas que observei na sala *Linux Shells*. Reconstituí ou sanitizei alguns trechos para publicação e omiti flags e credenciais do laboratório.
 
 **Próxima etapa da jornada:** aplicar esses fundamentos a atividades de análise de logs, triagem de eventos e automações defensivas em ambientes autorizados.

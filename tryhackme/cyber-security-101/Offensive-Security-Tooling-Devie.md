@@ -9,7 +9,7 @@
 
 ## 1. Visão geral
 
-Este relatório documenta a análise e a exploração controlada de uma aplicação web Python em um laboratório do TryHackMe. O exercício envolveu reconhecimento de serviços, revisão de código-fonte disponibilizado pela aplicação, identificação de execução insegura de expressões, obtenção de uma sessão remota, análise de permissões Linux e investigação de um mecanismo de backup que seguia links simbólicos.
+Neste laboratório do TryHackMe, analisei uma aplicação web Python e seus problemas de segurança. Investiguei a exposição de serviços, a avaliação insegura de expressões, as permissões Linux e o comportamento de uma rotina de backup com links simbólicos.
 
 **Escopo e ética:** todas as atividades descritas foram realizadas na máquina disponibilizada para treinamento. Não são publicadas flags, senhas, chaves de criptografia ou respostas de desafios. Endereços de IP usados durante a sessão foram substituídos por marcadores genéricos.
 
@@ -282,7 +282,7 @@ Essa distinção é importante para manter a documentação técnica fiel às ev
 
 O laboratório reuniu uma cadeia de atividades importante para a formação em segurança: reconhecimento, análise de código, exploração de aplicação web, obtenção de shell, movimentação entre identidades Linux e investigação de riscos em operações de backup privilegiadas.
 
-A experiência também reforçou a disciplina de documentar **o que foi efetivamente observado**, distinguir resultados de hipóteses e preservar credenciais e flags fora de repositórios públicos.
+Aprendi a separar o que observei das minhas hipóteses e a registrar os resultados sem expor credenciais ou flags.
 
 ---
 

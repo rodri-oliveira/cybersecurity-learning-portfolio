@@ -15,7 +15,7 @@ Este repositório documenta **estudos e laboratórios autorizados**. Não deve c
 - [ ] O ambiente e o material são próprios ou há autorização expressa para divulgação?
 - [ ] Removi tokens, cookies, senhas, chaves, endpoints internos e nomes de usuários reais?
 - [ ] O conteúdo não revela dados de clientes, colegas ou terceiros?
-- [ ] Capturas, logs, IPs e identificadores foram substituídos por amostras fictícias ou anonimizados?
+- [ ] Substituí ou anonimizei capturas, logs, IPs e identificadores?
 - [ ] Conferi **o diff e os arquivos adicionados**, não apenas o `.gitignore`?
 - [ ] Separei evidências observadas de interpretações e hipóteses?
 - [ ] Não publiquei flags, respostas de desafios ou material restrito de plataformas de treinamento?

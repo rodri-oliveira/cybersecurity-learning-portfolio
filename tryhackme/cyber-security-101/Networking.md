@@ -39,7 +39,7 @@ Este conjunto de laboratórios teve como propósito:
 
 ### 2.1 Modelos, endereços e transporte
 
-Foram revisados fundamentos necessários para interpretar capturas:
+Revisei os fundamentos necessários para interpretar capturas:
 
 | Conceito | Utilidade prática |
 |---|---|
@@ -107,7 +107,7 @@ Na sala *Wireshark: The Basics*, o foco foi a interface gráfica e a inspeção 
 - A aplicação do filtro de exibição `http` reduziu o conjunto mostrado a **1.089 pacotes** (aproximadamente 1,9%).
 - Foram analisados campos HTTP, IPv4, TCP, conteúdo de aplicação e metadados dos quadros (*frames*).
 - Na inspeção de um pacote HTTP, foi identificado **TTL 47** e **payload TCP de 424 bytes**.
-- Objetos de uma conversa HTTP foram inspecionados com as funções de acompanhamento de fluxo e exportação.
+- Inspecionei objetos de uma conversa HTTP com as funções de acompanhamento de fluxo e exportação.
 
 ### 4.3 Método de análise
 
@@ -121,7 +121,7 @@ Na sala *Wireshark: The Basics*, o foco foi a interface gráfica e a inspeção 
 
 ## 5. Análise de pacotes com Tcpdump
 
-Na sala *Tcpdump: The Basics*, foi utilizado o arquivo `traffic.pcap`.
+Na sala *Tcpdump: The Basics*, analisei a captura `traffic.pcap`.
 
 ### 5.1 Contagem de pacotes ICMP
 
@@ -306,7 +306,7 @@ nmap -sV -p 8008 10.64.154.159
 - `-sV`: tenta identificar produto e versão.
 - `-p 8008`: restringe a verificação à porta indicada.
 
-**Status:** a sintaxe foi estudada e recomendada; a saída da execução não foi disponibilizada no histórico analisado. Não se atribui nome ou versão do servidor sem evidência.
+**Status:** estudei a sintaxe, mas não tenho a saída dessa execução para confirmar o nome ou a versão do servidor.
 
 ### 6.6 Timing e apresentação dos resultados
 
@@ -363,7 +363,7 @@ O laboratório rejeitou um endereço de origem que era consistente com as linhas
 
 ### 7.4 Alvo incorreto no Nmap
 
-A primeira varredura TCP Connect foi executada contra o IP do AttackBox. Após a conferência visual dos dois endereços do ambiente, a execução foi refeita no alvo correto.
+Fiz a primeira varredura TCP Connect no IP da AttackBox. Depois de conferir os dois endereços do laboratório, repeti a varredura na máquina-alvo.
 
 **Lição de segurança:** confirmar escopo, autorização e identidade do destino **antes de cada varredura**. A legitimidade da ferramenta não elimina o risco de analisar o equipamento errado.
 

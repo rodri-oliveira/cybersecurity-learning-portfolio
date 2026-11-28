@@ -51,13 +51,13 @@ Diretório utilizado:
 
 ## 3. Hashing Basics
 
-Os tópicos estudados anteriormente na trilha incluíram hashing versus criptografia, segurança de senhas, Hashcat, HMAC e Base64. Esta seção registra os **assuntos abordados**; não reconstrói saídas de terminal ausentes do histórico.
+Estudei as diferenças entre hashing e criptografia, além de segurança de senhas, Hashcat, HMAC e Base64. Para esses tópicos, minhas anotações cobrem os conceitos.
 
 ## 4. John the Ripper — laboratório
 
 ### Task 4 — Cracking Basic Hashes
 
-Foram praticados testes com formatos MD5, SHA-1 e SHA-256:
+Pratiquei testes com formatos MD5, SHA-1 e SHA-256:
 
 ```bash
 john --format=raw-md5 --wordlist=/usr/share/wordlists/rockyou.txt ~/John-the-Ripper-The-Basics/Task04/hash1.txt
@@ -110,7 +110,7 @@ john --single --format=raw-md5 hash07-single.txt
 
 ### Task 8 — Custom Rules
 
-Foram estudadas regras de transformação de palavras:
+Estudei regras de transformação de palavras:
 
 | Regra | Função |
 |---|---|
@@ -208,7 +208,7 @@ Uma **passphrase SSH** não é necessariamente a senha de login do usuário no L
 | Task 10 | RAR5: senha recuperada e arquivo interno identificado |
 | Task 11 | Chave SSH: passphrase recuperada (`1g`) |
 
-O relatório documenta resultados observados no terminal; não inventa capturas de tela ou comprovações. A conclusão da trilha foi informada pelo estudante e não corresponde a uma verificação independente do progresso na plataforma.
+Registrei os resultados que observei no terminal e as limitações de cada teste. Concluí a trilha e reuni aqui minhas anotações de laboratório.
 
 ## 7. Aplicações para SOC
 
@@ -220,7 +220,7 @@ O relatório documenta resultados observados no terminal; não inventa capturas 
 
 ## 8. Limitações e próximos passos
 
-**Dificuldade documentada:** a tentativa de recuperação do quarto hash SHA-512 na Task 4 terminou sem correspondência no dicionário utilizado. Um ataque com regras foi interrompido. O exercício não deve ser apresentado como resolvido sem uma evidência nova.
+**Dificuldade:** não encontrei correspondência no dicionário para o quarto hash SHA-512 da Task 4. Interrompi a tentativa com regras e deixei esse exercício em aberto.
 
 Próximos estudos recomendados: comparar SHA-512 puro, SHA-512-crypt, PBKDF2, bcrypt, scrypt e Argon2; praticar regras personalizadas em laboratório; estudar rotação de chaves SSH; correlacionar alertas de autenticação e exposição de credenciais em SIEM/EDR.
 

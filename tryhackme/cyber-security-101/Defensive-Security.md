@@ -4,7 +4,7 @@
 
 ## 1. Visão geral
 
-Este relatório consolida o módulo **Defensive Security** da trilha Cyber Security 101 do TryHackMe, concluído em 14 de novembro de 2026. O objetivo foi desenvolver fundamentos de operações de segurança, investigação forense, resposta a incidentes e análise de logs, com foco na atuação de um analista SOC L1.
+Concluí o módulo **Defensive Security** da trilha Cyber Security 101 do TryHackMe em 14 de novembro de 2026. Estudei operações de segurança, investigação forense, resposta a incidentes e análise de logs com foco na atuação em SOC L1.
 
 ### Conteúdo estudado
 
@@ -15,7 +15,7 @@ Este relatório consolida o módulo **Defensive Security** da trilha Cyber Secur
 | Incident Response Fundamentals | Classificação de incidentes, PICERL, playbooks e contenção em EDR simulado |
 | Logs Fundamentals | Windows Event Viewer, correlação de eventos e filtragem de logs HTTP |
 
-**Ambiente:** TryHackMe AttackBox (Linux), máquina virtual Windows e interfaces simuladas de SIEM e EDR. Todos os exercícios foram conduzidos em ambiente educacional autorizado.
+**Ambiente:** usei a TryHackMe AttackBox (Linux), uma máquina virtual Windows e interfaces simuladas de SIEM e EDR. Fiz todos os exercícios em ambiente educacional autorizado.
 
 ## Sumário
 
@@ -50,7 +50,7 @@ A triagem utiliza os **5 Ws**: What (o quê), When (quando), Where (onde), Who (
 
 ### Laboratório: triagem de varredura de portas
 
-Foi investigado o alerta **#167 — Port Scanning Activity Detected from IP: 10.0.0.8**, classificado como P2 / High Severity. O alerta foi assumido com **Acknowledge** e aberto na opção **Investigate in SIEM**.
+Investiguei o alerta **#167 — Port Scanning Activity Detected from IP: 10.0.0.8**, classificado como P2 / High Severity. Assumi o alerta com **Acknowledge** e o abri em **Investigate in SIEM**.
 
 A interface apresentou 4.300 registros associados ao alerta. A análise dos registros de tráfego permitiu identificar o scanner, o destino e o horário da atividade.
 
@@ -92,7 +92,7 @@ O modelo apresentado na sala divide a investigação forense em quatro fases:
 
 A aquisição deve respeitar autorização adequada, cadeia de custódia e integridade da evidência. Um **write blocker** impede gravações no dispositivo original durante a aquisição. A cadeia de custódia registra responsáveis, datas, armazenamento e acessos à evidência.
 
-A sala abordou imagens de disco (dados não voláteis) e imagens de memória (dados voláteis), além de FTK Imager, Autopsy, DumpIt e Volatility. Essas ferramentas foram estudadas conceitualmente; o exercício executado concentrou-se em metadados.
+Estudei imagens de disco e de memória, além de FTK Imager, Autopsy, DumpIt e Volatility. Na prática, concentrei o exercício na análise de metadados.
 
 ### Laboratório: análise de carta de resgate e fotografia
 
@@ -108,7 +108,7 @@ ls -l
 - `cd`: altera o diretório atual.
 - `ls -l`: lista arquivos com detalhes de permissões, tamanho e propriedade.
 
-Foram identificados os arquivos `ransom-letter.pdf`, `ransom-letter.doc` e `letter-image.jpg`, entre outros materiais do laboratório.
+Identifiquei os arquivos `ransom-letter.pdf`, `ransom-letter.doc` e `letter-image.jpg`, entre outros materiais do laboratório.
 
 #### Metadados do PDF
 
@@ -223,7 +223,7 @@ A prática diferenciou presença de um arquivo de sua execução e apresentou a 
 
 Cenário: investigação de um sistema Windows comprometido, relacionado a um incidente de exfiltração de dados de um servidor de arquivos.
 
-Foi utilizado o **Event Viewer**, acessando `Windows Logs > Security > Filter Current Log` para filtrar os registros por Event ID.
+Usei o **Event Viewer** e acessei `Windows Logs > Security > Filter Current Log` para filtrar os registros por Event ID.
 
 | Event ID | Descrição |
 |---|---|
@@ -324,7 +324,7 @@ Também é importante verificar a ordem cronológica pelos timestamps, sem presu
 
 O módulo consolidou a transição de fundamentos de segurança para atividades defensivas. A prática de SOC L1 passou a envolver a identificação de evidências, validação de contexto, correlação de registros e documentação de resultados, em vez de apenas executar técnicas ofensivas.
 
-O próximo passo é aprofundar a trilha SOC Level 1, com exercícios de investigação de alertas, análise de logs, SIEM, EDR e escalonamento de incidentes. Os conceitos foram praticados em laboratórios guiados; o objetivo seguinte é ganhar autonomia por meio de repetição em novos cenários.
+Pratiquei esses conceitos em laboratórios guiados. Quero ganhar autonomia na trilha SOC Level 1 com novos exercícios de investigação de alertas, análise de logs, SIEM, EDR e escalonamento de incidentes.
 
 ---
 

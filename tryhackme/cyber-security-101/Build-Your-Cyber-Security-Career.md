@@ -2,7 +2,7 @@
 
 > Relatório de estudos — TryHackMe | Cyber Security 101 | Formação em segurança defensiva (Blue Team)
 
-**Data de conclusão informada:** 25/11/2026  
+**Data de conclusão:** 25/11/2026<br>
 **Objetivo profissional:** SOC Analyst L1 / Analista de Segurança da Informação Júnior  
 **Natureza das atividades:** estudos teóricos, exercícios interativos e avaliação orientativa de carreira.
 
@@ -78,7 +78,7 @@ Não existe segurança absoluta. Os controles devem ser selecionados considerand
 | Integrity (Integridade) | Alteration (Alteração) | Modificação indevida de dados financeiros. |
 | Availability (Disponibilidade) | Destruction/Denial (Destruição/Negação) | Interrupção da infraestrutura de rede. |
 
-Durante os exercícios interativos, foram analisados cenários envolvendo documentos falsificados, verificação de assinaturas, sigilo de informações e disponibilidade contínua de serviços. A verificação de assinaturas está diretamente relacionada à autenticidade; quando limitada às três alternativas CIA, a atividade a enquadrou como integridade.
+Nos exercícios interativos, analisei cenários com documentos falsificados, verificação de assinaturas, sigilo de informações e disponibilidade de serviços. A verificação de assinaturas está ligada à autenticidade. Entre as três alternativas da tríade CIA, a atividade a classificou como integridade.
 
 ### 3.3 Além da CIA
 
@@ -149,7 +149,7 @@ A sala apresentou os seguintes princípios de arquitetura e projeto de seguranç
 
 Os exercícios abordaram a desativação de um servidor inseguro não essencial (princípio 2), a concessão de acesso restrito a um representante comercial (princípio 1) e o tratamento de falhas de rede e energia em um caixa eletrônico (princípio 5).
 
-Zero Trust e Trust but Verify também foram mencionados nos objetivos da sala. Não há registros detalhados das respectivas atividades nesta sessão de acompanhamento; por isso, não são apresentados como exercícios validados individualmente.
+A sala também citou Zero Trust e Trust but Verify. Não tenho anotações detalhadas dessas atividades para documentá-las como exercícios concluídos individualmente.
 
 ## 4. Careers in Cyber
 
@@ -168,9 +168,9 @@ A sala apresentou diferentes possibilidades de atuação em segurança cibernét
 
 O questionário interativo retornou o perfil **Security Analyst**, recomendando as trilhas Pre Security, SOC Level 1 e Jr Penetration Tester.
 
-As escolhas foram orientadas para atividades investigativas, análise de logs, validação de alertas e identificação antecipada de problemas. Portanto, o resultado é coerente com o direcionamento de carreira adotado, mas não constitui avaliação vocacional independente, certificação técnica ou comprovação de experiência profissional.
+Priorizei atividades de investigação, análise de logs, validação de alertas e identificação antecipada de problemas. O resultado combina com meu objetivo de atuar em SOC e serve como orientação de carreira. É uma atividade didática, sem certificação ou comprovação de experiência profissional.
 
-As afirmações da sala sobre crescimento do mercado e remuneração foram estudadas como conteúdo didático, sem validação independente de dados atuais do mercado brasileiro.
+Estudei as afirmações da sala sobre crescimento do mercado e remuneração como conteúdo didático. Não conferi dados atuais do mercado brasileiro.
 
 ## 5. Aplicação ao SOC Level 1
 
@@ -189,7 +189,6 @@ Essas competências complementam os estudos anteriores de ferramentas defensivas
 
 - Os exercícios desta seção foram predominantemente conceituais; não houve implantação de SIEM, EDR ou infraestrutura de segurança.
 - Os desafios cronometrados exigiram novas tentativas. Uma tabela de revisão permitiu reduzir a dependência do envio de capturas durante a contagem regressiva.
-- A conclusão da seção foi informada pelo estudante; não houve verificação independente de certificado ou de progresso na plataforma.
 - O registro das atividades de Security Principles é parcial para os tópicos posteriores à ISO/IEC 19249.
 - Nenhuma flag, senha ou credencial foi incluída neste documento.
 

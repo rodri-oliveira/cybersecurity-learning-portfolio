@@ -19,7 +19,7 @@ Explicar os conceitos e as siglas relevantes com minhas próprias palavras.
 
 ## 4. Procedimentos realizados
 
-Para cada comando ou ferramenta utilizada, registrar:
+Para cada ferramenta ou comando, descrever em primeira pessoa o que fiz e identificar separadamente os exemplos teóricos:
 
 - **Comando/ferramenta:** `[exemplo sanitizado]`
 - **Elementos da sintaxe:** significado do comando, opções, parâmetros e argumentos.
@@ -29,7 +29,7 @@ Para cada comando ou ferramenta utilizada, registrar:
 
 ## 5. Dificuldades e correções
 
-Registrar eventuais erros e como foram investigados e resolvidos.
+Registrar os erros que encontrei e como investiguei ou resolvi cada um.
 
 ## 6. Evidências
 
@@ -37,7 +37,7 @@ Adicionar somente imagens ou trechos de saída **previamente revisados e sanitiz
 
 ## 7. Conclusões
 
-Descrever o que foi demonstrado, o que permaneceu inconclusivo e o que aprendi.
+Descrever o que demonstrei, o que permaneceu inconclusivo e o que aprendi.
 
 ## 8. Próximos estudos
 

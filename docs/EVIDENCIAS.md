@@ -6,8 +6,8 @@
 
 | Campo | Como preencher |
 | --- | --- |
-| Contexto | Qual foi a pergunta técnica investigada? |
-| Escopo | Qual ambiente autorizado foi utilizado? |
+| Contexto | Que pergunta técnica investiguei? |
+| Escopo | Que ambiente autorizado usei? |
 | Fonte | Sistema, log, ferramenta ou comando responsável pela observação |
 | Momento | Data da análise, sem expor dados pessoais |
 | Procedimento | Passos reproduzíveis e explicação dos comandos |

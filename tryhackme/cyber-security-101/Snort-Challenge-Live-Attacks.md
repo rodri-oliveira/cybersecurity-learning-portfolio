@@ -45,7 +45,7 @@ Os cenários trabalhados foram:
 
 A máquina usada nessa etapa apresentava `eth0` com endereço `10.64.155.223` e `eth1` com endereço `10.234.0.1`.
 
-Comandos executados durante a investigação:
+Comandos que executei durante a investigação:
 
 ```bash
 ip -br addr
@@ -58,7 +58,7 @@ ps -fp 831,1534
 
 **Aprendizado de triagem:** inicialmente apareceu tráfego na porta 80, mas a análise do processo associado mostrou `python3 -m websockify`, componente de encaminhamento WebSocket ligado ao ambiente. Esse tráfego não deveria ser classificado automaticamente como ataque.
 
-Em seguida, observamos outras comunicações:
+Em seguida, observei outras comunicações:
 
 ```bash
 sudo timeout 10 tcpdump -n -i eth1 -c 10
@@ -120,7 +120,7 @@ drop tcp 10.10.245.36 any -> 10.10.140.29 22 (msg:"Block SSH Attack"; sid:100000
 
 ### 4.4 Teste, dificuldade e correção
 
-Foi testada a configuração em modo passivo:
+Testei a configuração em modo passivo:
 
 ```bash
 sudo snort -T -c /etc/snort/snort.conf -i eth0
@@ -167,7 +167,7 @@ O Snort processou **24.533 pacotes** em aproximadamente **5 minutos e 30 segundo
 
 O primeiro comando `ip -br addr` foi executado inadvertidamente na AttackBox (`10.64.111.113`). A análise foi corrigida, passando para a máquina da **Task 3**, cujo `eth0` possuía o endereço `10.64.129.137`.
 
-Comandos executados:
+Comandos que executei:
 
 ```bash
 ip -br addr
@@ -202,7 +202,7 @@ A regra adicionada na Task 3 foi:
 drop tcp 10.10.196.55 any -> 10.10.144.156 4444 (msg:"Block Reverse Shell"; sid:1000002; rev:1;)
 ```
 
-O conteúdo foi conferido com:
+Conferi o conteúdo com:
 
 ```bash
 cat -n /etc/snort/rules/local.rules
@@ -273,4 +273,4 @@ A prática desenvolveu habilidades aplicáveis ao trabalho de um **SOC L1 (Secur
 
 ---
 
-**Nota de publicação:** relatório educacional baseado nos comandos e saídas efetivamente apresentados durante o laboratório. Flags, credenciais e senhas foram omitidas intencionalmente. A aceitação de cada resposta textual pelo botão *Check* do TryHackMe não foi documentada integralmente no histórico; o resultado prático observado foi a geração das flags nos dois cenários.
+**Nota de publicação:** omiti flags, credenciais e senhas. Observei a geração dos arquivos de flag nos dois cenários. Minhas anotações não cobrem a validação de todas as respostas textuais pelo botão *Check* do TryHackMe.

@@ -2,7 +2,7 @@
 
 Portfólio de estudos e laboratórios para minha transição a **Analista de Segurança da Informação Júnior / SOC Analyst L1 (Blue Team)**.
 
-Documentação de aprendizado — não representa experiência profissional prévia em SOC. Meu método é **conceito → comando → execução → interpretação → relatório**, com foco em distinguir fatos observados de hipóteses.
+Registro meu aprendizado com o método **conceito → comando → execução → interpretação → relatório**. Distingo o que observei em laboratório das hipóteses que ainda preciso verificar. Minha prática em SOC até aqui é de laboratório.
 
 ## Relatórios publicados
 
@@ -10,7 +10,7 @@ Documentação de aprendizado — não representa experiência profissional pré
 | --- | --- | --- |
 | [Active Directory Basics](tryhackme/cyber-security-101/active-directory-basics.md) | Domínios, OUs, GPOs, autenticação e delegação | Relatório disponível |
 
-**Importante:** esta tabela lista somente arquivos cuja existência foi verificada. Outros exercícios concluídos ainda podem precisar de publicação ou revisão; não são apresentados aqui como relatórios disponíveis.
+O índice destaca relatórios disponíveis no portfólio.
 
 ## Trilhas de estudo
 
@@ -29,7 +29,7 @@ Documentação de aprendizado — não representa experiência profissional pré
 
 **SIEM, EDR e SOAR:** objetivos de estudo futuros, não experiência prática comprovada neste repositório.
 
-Use o [modelo de relatório técnico](TEMPLATE-RELATORIO.md) para manter a documentação consistente e baseada em evidências reais.
+Uso o [modelo de relatório técnico](TEMPLATE-RELATORIO.md) para documentar o que pratiquei e as evidências que sustentam minhas conclusões.
 
 ## Padrão dos relatórios
 

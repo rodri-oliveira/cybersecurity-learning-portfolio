@@ -15,7 +15,7 @@
 
 ## Objetivos
 
-Documentar atividades de análise estática, triagem de executáveis, investigação de memória e simulação de serviços de rede em laboratórios autorizados do TryHackMe. O foco é desenvolver competências aplicáveis à atuação como SOC Analyst L1, distinguindo evidências observadas, hipóteses e resultados apresentados pelo material didático.
+Documentei minhas atividades de análise estática, triagem de executáveis, investigação de memória e simulação de serviços de rede nos laboratórios do TryHackMe. Meu foco foi desenvolver competências para SOC L1 e distinguir minhas observações, minhas hipóteses e os exemplos do material didático.
 
 O relatório não contém flags, senhas, amostras de malware ou scripts maliciosos completos. Os endereços externos suspeitos estão neutralizados (*defanged*). Os endereços privados de laboratório são temporários.
 
@@ -40,7 +40,7 @@ capa.exe -j .\cryptbot.bin > cryptbot.json
 
 - `Get-FileHash`: calcula o hash do arquivo; `-Algorithm SHA256` seleciona o algoritmo.
 - `capa.exe`: ferramenta de identificação de capacidades; `-j` solicita saída JSON; `>` salva a saída em um arquivo.
-- O CAPA Web Explorer e sua caixa de pesquisa global foram utilizados para interpretar os resultados.
+- Usei a busca global do CAPA Web Explorer para interpretar os resultados.
 
 **SHA-256 registrado:** `AE7BC6B6F6ECB206A7B957E4BB86E0D11845C5B2D9F7A00A482BEF63B567CE4C`
 
@@ -110,7 +110,7 @@ ls -lh
 
 O parâmetro `--no-check-certificate` foi usado apenas no ambiente controlado. Os dois downloads retornaram HTTP `200 OK`, 258 bytes e `text/html`, evidenciando que a extensão do arquivo não determina seu conteúdo. Nenhuma amostra real foi executada.
 
-Após encerrar o INetSim com `Ctrl+C`, foram analisados os relatórios:
+Após encerrar o INetSim com `Ctrl+C`, analisei os relatórios:
 
 ```bash
 sudo cat /var/log/inetsim/report/report.2286.txt
@@ -190,7 +190,7 @@ ls -lh *.txt
 | Strings Big Endian | 6,2 M |
 | Strings Little Endian | 6,3 M |
 
-Os dez arquivos foram confirmados como não vazios. A sala também apresentou automação com laço `for`; o procedimento efetivamente realizado foi individual, com redirecionamento de saída.
+Confirmei que os dez arquivos continham dados. A sala apresentou uma alternativa com laço `for`. No laboratório, gerei as saídas individualmente com redirecionamento.
 
 #### Investigação das regiões suspeitas
 
@@ -210,7 +210,7 @@ As regiões RWX (leitura, escrita e execução) foram sinalizadas pelo Malfind. 
 
 O DllList confirmou o caminho `C:\Intel\ivecuqmanpnirkt615\@WanaDecryptor@.exe`, base `0x400000`, tamanho `0x3d000`. A correlação com PsTree e CmdLine reforça a associação entre os executáveis da amostra WannaCry.
 
-O PsScan e FileScan foram executados e preservados, mas não foi realizada uma comparação exaustiva nem uma investigação completa de seus resultados.
+Executei o PsScan e o FileScan e guardei as saídas. A comparação detalhada e a investigação completa desses resultados ficaram em aberto.
 
 ## FLARE-VM — Arsenal of Tools
 
@@ -229,7 +229,7 @@ O PsScan e FileScan foram executados e preservados, mas não foi realizada uma c
 | FLOSS | Extração e recuperação de strings |
 | Wireshark | Análise de tráfego de rede |
 
-A relação `System` (PID 4) → `smss.exe` (PID 288) foi confirmada localmente no Process Explorer, estabelecendo uma referência de comportamento normal do Windows.
+Confirmei no Process Explorer a relação `System` (PID 4) → `smss.exe` (PID 288) como referência de comportamento normal do Windows.
 
 ### 2. Análise estática com PEStudio
 
@@ -254,7 +254,7 @@ O material didático de `windows.exe` destacou `set_UseShellExecute`, `RijndaelM
 
 ### 3. Análise com CFF Explorer
 
-A amostra `possible_medusa.txt` foi aberta no CFF Explorer sem execução.
+Abri a amostra `possible_medusa.txt` no CFF Explorer sem executá-la.
 
 | Propriedade | Resultado |
 |---|---|
@@ -270,7 +270,7 @@ A divergência entre extensão `.txt` e formato PE32 foi confirmada. A questão 
 
 No Procmon, foi aplicado o filtro `Process Name contains cobalt` com ação `Include`. Nenhum evento correspondente apareceu. O Process Explorer também não apresentou o processo ativo; a árvore do Procmon não revelou o executável na captura inspecionada.
 
-Para responder às questões, foram utilizadas as capturas fornecidas pelo TryHackMe:
+Usei as capturas fornecidas pelo TryHackMe para responder às questões:
 
 | Campo | Evidência didática |
 |---|---|
@@ -297,12 +297,12 @@ Indicadores observados nas amostras ou apresentados pelo material didático; nã
 
 ## Limitações e lições aprendidas
 
-- As evidências locais não foram confundidas com exemplos fornecidos pela plataforma.
+- Separei minhas observações dos exemplos fornecidos pela plataforma.
 - Alta entropia, nomes suspeitos, funções criptográficas e regiões RWX exigem contextualização; isoladamente, não comprovam atividade maliciosa.
 - Hashes idênticos podem relacionar arquivos renomeados; MD5 e SHA-1 não devem ser o único mecanismo de verificação contra adulterações intencionais.
 - O INetSim apresentou falhas de DNS/HTTP, mas o serviço HTTPS foi validado por requisições e relatórios.
-- O relatório não afirma aquisição forense original, cadeia de custódia formal, contenção real ou execução de malware, pois esses procedimentos não foram realizados.
-- Os registros de CyberChef e CAPA disponíveis são menos detalhados que os das salas REMnux e FLARE-VM; não foram inventados resultados adicionais.
+- O exercício não incluiu aquisição forense original, cadeia de custódia formal, contenção real ou execução de malware.
+- Minhas anotações de CyberChef e CAPA têm menos detalhes do que as de REMnux e FLARE-VM.
 - As salas Dig Dug e Training Impact on Teams não foram incluídas, por serem atividades distintas do módulo aqui documentado.
 
 ## Competências desenvolvidas
