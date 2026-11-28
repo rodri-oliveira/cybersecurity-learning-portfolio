@@ -22,6 +22,7 @@ Nestes relatos, descrevo o que estudei, o que testei em laboratório e o que apr
 | [Defensive Security Tooling](tryhackme/cyber-security-101/Defensive-Security-Tooling.md) | Análise estática, triagem de executáveis e investigação de memória |
 | [Build Your Cyber Security Career](tryhackme/cyber-security-101/Build-Your-Cyber-Security-Career.md) | Princípios de segurança e carreira em Blue Team |
 | [Security Analyst Intro](tryhackme/soc-level-1/case-studies/SOC-L1-001-Security-Analyst-Intro.md) | SOC Level 1, triagem e investigação simulada |
+| [Humans as Attack Vectors](tryhackme/soc-level-1/case-studies/SOC-L1-003-Humans-as-Attack-Vectors.md) | SOC Level 1, engenharia social, triagem e mitigação |
 
 ## Trilhas de estudo
 
