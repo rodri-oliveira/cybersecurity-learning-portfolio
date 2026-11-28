@@ -8,7 +8,7 @@
 **Objetivo profissional:** SOC Analyst Jr. / Blue Team  
 **Status:** módulo concluído.
 
-> **Ética, evidências e privacidade:** reuni minhas anotações e as evidências que guardei dos exercícios. Identifico as ações cuja execução pude confirmar e omito senhas, flags, tokens e respostas de desafios. Os endereços IP de laboratório são temporários.
+> **Ética, evidências e privacidade:** reúno neste relatório meus registros de estudo e prática. Distingo ações com evidências preservadas de conceitos estudados. Senhas, flags, tokens de autenticação e respostas de desafios foram intencionalmente omitidos. Endereços IP do laboratório são temporários e não servem como alvos permanentes.
 
 ## Sumário
 
@@ -33,9 +33,9 @@ O módulo apresentou os fundamentos de comunicação web, linguagens do navegado
 | Sala | Tópicos principais | Registro disponível |
 |---|---|---|
 | **Web Application Basics** | Front-end/back-end, URL, HTTP, headers, cookies, códigos de status, cabeçalhos de segurança, API | Exercícios e respostas confirmados ao longo das Tasks 1–10; prática GET e POST observada |
-| **JavaScript Essentials** | Variáveis, console, scripts internos/externos, DOM, diálogos, validação de cliente e minificação | Guardei parte das saídas dos exercícios |
+| **JavaScript Essentials** | Variáveis, console, scripts internos/externos, DOM, diálogos, validação de cliente e minificação | Registros de estudo; saídas específicas preservadas em parte |
 | **SQL Fundamentals** | Bancos relacionais, MySQL, SQL, CRUD, cláusulas, operadores e funções | Acesso MySQL e prática CRUD documentados; parte das consultas posteriores aparece apenas como exercício explicado |
-| **Burp Suite: The Basics** | Proxy, FoxyProxy, Site map, Scope, interceptação HTTPS, edição de requisições e XSS | Concluí a sala e guardei capturas e saídas do laboratório |
+| **Burp Suite: The Basics** | Proxy, FoxyProxy, Site map, Scope, interceptação HTTPS, edição de requisições e XSS | Prints e saídas práticas confirmados; conclusão do exercício registrada |
 
 **Separação de funções:** um analista SOC N1 normalmente investiga logs e alertas e escala incidentes; o Burp Suite é principalmente uma ferramenta de teste de segurança web. Conhecer o Burp ajuda a compreender o tráfego e as técnicas que podem aparecer em alertas, mas não autoriza testes ativos em sites de terceiros.
 
@@ -118,14 +118,14 @@ Na Task 10, a aplicação simulou requisições HTTP a uma API:
 | Operação | Endpoint | Objetivo | Evidência |
 |---|---|---|---|
 | `GET` | `/api/users` | Recuperar lista de usuários | Resposta `200 OK` e tabela HTML com Alice, Bob e Charlie; desafio validado |
-| `POST` | `/api/user/2` | Alterar país de Bob de `UK` para `US` | Corpo `country=US` observado, `Content-Length: 9`; confirmei a segunda questão |
+| `POST` | `/api/user/2` | Alterar país de Bob de `UK` para `US` | Corpo `country=US` observado, `Content-Length: 9`; segunda questão concluída |
 | `DELETE` | `/api/user/2` | Solicitar exclusão de Bob | Método e destino configurados e envio orientado; não há saída da resposta final preservada |
 
 **Lição:** o método HTTP, o caminho, os cabeçalhos e o corpo desempenham funções diferentes. Uma requisição pode estar correta na sintaxe, mas seu processamento depende das validações e da lógica do servidor.
 
 ## 3. JavaScript Essentials
 
-> Guardei saídas de parte dos exercícios de JavaScript.
+> Registros de estudo e prática. Preservei evidências de parte dos exercícios, mas não todas as saídas.
 
 ### 3.1 Variáveis, operações e console
 
@@ -181,7 +181,7 @@ A sala também abordou condicionais e a possibilidade de contornar validações 
 
 ## 4. SQL Fundamentals
 
-> Nesta seção, diferencio os comandos que executei das consultas que estudei como exemplo.
+> Distingo os comandos cuja execução observei dos exemplos que utilizei para estudar os conceitos.
 
 ### 4.1 Modelo de dados
 
@@ -308,7 +308,7 @@ Durante a navegação, observei a página de produtos e o formulário de suporte
 | Tamanho registrado | 215 bytes |
 | `Referer` | Página `/ticket/` |
 | `Content-Type` da resposta | `text/plain` |
-| Resultado | Inspecionei a resposta e confirmei o desafio. Omiti a flag. |
+| Resultado | Resposta inspecionada, e conclusão do desafio registrada; flag omitida |
 
 **Diagnóstico:** a presença de um endpoint incomum foi verificada pelo *Site map*, sem depender de tentativas aleatórias de URL. Um painel `Response` inicialmente vazio não provava ausência de conteúdo; após a navegação e nova captura, uma resposta foi observada.
 
@@ -395,7 +395,7 @@ O teste demonstrou execução de script na aplicação do laboratório; **não d
 | Endpoint incomum encontrado no Site map | Investigar o contexto da requisição, inclusive o `Referer`, antes de concluir |
 | Confusão sobre o papel do Burp no SOC | Diferenciar investigação defensiva baseada em logs de testes ativos autorizados |
 | Questão de configuração do Burp com respostas `yea/nay` | Ler literalmente o formato solicitado, sem assumir `yes/no` |
-| Erros SQL 1064 e 1193 na prática de SQL | Revisar sintaxe e executar instruções completas (`UPDATE ... SET ... WHERE ...`) |
+| Erros SQL 1064 e 1193 durante a prática | Revisar sintaxe e executar instruções completas (`UPDATE ... SET ... WHERE ...`) |
 
 ## 9. Glossário de comandos, métodos e siglas
 
@@ -460,11 +460,11 @@ O teste demonstrou execução de script na aplicação do laboratório; **não d
 
 ## 11. Evidências, limitações e conclusão
 
-### Evidências que observei ou confirmei
+### Evidências que registrei
 
 - Exercício HTTP GET retornando `200 OK` e lista de usuários no simulador de API.
 - Exercício POST enviado com `country=US` para atualizar o registro didático; questão validada.
-- Criei e manipulei uma tabela de livros no MySQL e corrigi erros de sintaxe SQL.
+- Prática de criação e manipulação de tabela de livros no MySQL, incluindo correção de erros de SQL, registrada durante os estudos.
 - DOM em JavaScript alterado para mostrar o resultado de uma soma.
 - FoxyProxy ativado, listener Burp `127.0.0.1:8080`, requisição `GET` interceptada e encaminhada.
 - Site map de Bastion Hosting mapeado, endpoint incomum com `200 OK` e resposta analisada.
@@ -474,8 +474,9 @@ O teste demonstrou execução de script na aplicação do laboratório; **não d
 
 ### Limitações
 
-- Guardei apenas parte das saídas de JavaScript e SQL. Nas seções sem saídas, descrevo os conceitos estudados.
-- Não guardei a resposta final à requisição `DELETE` da Task 10 de Web Application Basics.
+- Não preservei todas as telas das atividades de JavaScript e SQL; por isso, apresento algumas seções como conceitos estudados.
+- A Task 10 de Web Application Basics não possui, no histórico recuperado, resposta final do `DELETE` para documentação detalhada.
+- Concluí o módulo, mas não incluí uma captura do painel de progresso do TryHackMe.
 - O resultado da demonstração XSS comprova a execução de uma janela de alerta no contexto do laboratório, não um incidente real.
 
 ### Conclusão

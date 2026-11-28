@@ -21,12 +21,14 @@ Nestes relatos, descrevo o que estudei, o que testei em laboratório e o que apr
 | [Snort Challenge — Live Attacks](tryhackme/cyber-security-101/Snort-Challenge-Live-Attacks.md) | Análise de tráfego e regras de detecção e prevenção |
 | [Defensive Security Tooling](tryhackme/cyber-security-101/Defensive-Security-Tooling.md) | Análise estática, triagem de executáveis e investigação de memória |
 | [Build Your Cyber Security Career](tryhackme/cyber-security-101/Build-Your-Cyber-Security-Career.md) | Princípios de segurança e carreira em Blue Team |
+| [Security Analyst Intro](tryhackme/soc-level-1/case-studies/SOC-L1-001-Security-Analyst-Intro.md) | SOC Level 1, triagem e investigação simulada |
 
 ## Trilhas de estudo
 
 - **TryHackMe:** [perfil de aprendizado](https://tryhackme.com/p/rodrigoleao.ci).
 - **Pre Security:** concluída, conforme registro de progresso.
-- **Cyber Security 101:** em andamento.
+- **Cyber Security 101:** relatórios de fundamentos publicados; conclusão integral não verificada.
+- **SOC Level 1:** em andamento — [índice dos estudos de caso](tryhackme/soc-level-1/README.md).
 - **Laboratório pessoal:** [Blue Team SOC Lab](https://github.com/rodri-oliveira/blue-team-soc-lab), com foco inicial em auditoria de dispositivo próprio via ADB.
 
 ## Competências em desenvolvimento
@@ -37,13 +39,13 @@ Nestes relatos, descrevo o que estudei, o que testei em laboratório e o que apr
 - Documentação de evidências e interpretação inicial de eventos.
 - Fundamentos de detecção e resposta a incidentes.
 
-Já pratiquei triagem de alertas e contenção de incidentes em interfaces simuladas de SIEM e EDR. Quero aprofundar essas práticas e estudar SOAR.
+**SIEM e EDR:** fundamentos e exercícios em interfaces simuladas; pretendo aprofundar a prática em ferramentas reais de laboratório. **SOAR:** objetivo de estudo futuro.
 
-Uso o [modelo de relatório técnico](TEMPLATE-RELATORIO.md) para documentar o que pratiquei e as evidências que sustentam minhas conclusões.
+Utilizo o [modelo de relatório técnico](TEMPLATE-RELATORIO.md) para fundamentos e o [modelo de investigação SOC](tryhackme/soc-level-1/TEMPLATE-INVESTIGATION.md) para estudos de caso. Sigo também a [convenção de commits](docs/COMMITS.md).
 
 ## Padrão dos relatórios
 
-Cada relatório deve documentar, quando aplicável:
+Nos meus relatórios, documento em primeira pessoa minhas ações e decisões, mantendo a linguagem técnica impessoal para conceitos e resultados objetivos. Distingo exercícios guiados de atividades independentes. Registro, quando aplicável:
 
 1. Objetivo e escopo do exercício.
 2. Ambiente autorizado e ferramentas.
@@ -55,7 +57,7 @@ Não publico flags, gabaritos, credenciais ou dados de terceiros. Evidências br
 
 ## Próximos passos
 
-Quero aprofundar a análise de logs e alertas e documentar as próximas investigações de laboratório Blue Team.
+Continuar a trilha SOC Level 1, documentar investigações conforme as evidências disponíveis, revisar relatórios anteriores quando necessário e ampliar práticas de laboratório Blue Team.
 
 ---
 

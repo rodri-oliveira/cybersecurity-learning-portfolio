@@ -5,7 +5,7 @@
 **Registro de estudos:** outubro–novembro de 2026  
 **Objetivo profissional:** desenvolver fundamentos práticos para atuação como Analista SOC Júnior.
 
-> **Escopo e integridade das evidências:** este relatório consolida atividades discutidas e praticadas durante a trilha de Networking, incluindo *Networking Concepts*, *Networking Secure Protocols*, *Wireshark: The Basics*, *Tcpdump: The Basics* e *Nmap: The Basics*. Os exemplos são restritos aos ambientes autorizados do TryHackMe. Resultados confirmados no terminal são indicados como evidências; conceitos apresentados sem registro de execução são tratados como conhecimento estudado. Não são publicadas flags, senhas ou dados de autenticação.
+> **Escopo e integridade das evidências:** reúno neste relatório as atividades que estudei e pratiquei durante a trilha de Networking, incluindo *Networking Concepts*, *Networking Secure Protocols*, *Wireshark: The Basics*, *Tcpdump: The Basics* e *Nmap: The Basics*. Os exemplos são restritos aos ambientes autorizados do TryHackMe. Resultados confirmados no terminal são indicados como evidências; conceitos apresentados sem registro de execução são tratados como conhecimento estudado. Não são publicadas flags, senhas ou dados de autenticação.
 
 ## Sumário
 
@@ -81,7 +81,7 @@ Na sala *Networking Secure Protocols*, estudei como os protocolos protegem dados
 
 ### 3.1 Exercício com tráfego TLS no Wireshark
 
-Usei o arquivo de chaves TLS (`ssl-key.log`) fornecido pelo laboratório para interpretar a captura HTTPS de teste no Wireshark.
+Na análise de uma captura de laboratório, utilizei um arquivo de registro de chaves TLS (`ssl-key.log`) configurado no Wireshark para permitir a interpretação de tráfego HTTPS de teste.
 
 **Lição técnica:** uma captura criptografada, sozinha, normalmente não expõe o conteúdo de aplicação. A descriptografia naquele exercício só foi possível porque o laboratório forneceu material de chaves apropriado. Isso não representa capacidade de descriptografar arbitrariamente sessões TLS de terceiros.
 
@@ -121,7 +121,7 @@ Na sala *Wireshark: The Basics*, pratiquei a navegação na interface e a inspe�
 
 ## 5. Análise de pacotes com Tcpdump
 
-Na sala *Tcpdump: The Basics*, analisei a captura `traffic.pcap`.
+Na sala *Tcpdump: The Basics*, utilizei o arquivo `traffic.pcap`.
 
 ### 5.1 Contagem de pacotes ICMP
 
@@ -363,7 +363,7 @@ O laboratório rejeitou um endereço de origem que era consistente com as linhas
 
 ### 7.4 Alvo incorreto no Nmap
 
-Fiz a primeira varredura TCP Connect no IP da AttackBox. Depois de conferir os dois endereços do laboratório, repeti a varredura na máquina-alvo.
+Executei inicialmente a varredura TCP Connect contra o IP do AttackBox. Após conferir os dois endereços do ambiente, repeti a execução no alvo correto.
 
 **Lição de segurança:** confirmar escopo, autorização e identidade do destino **antes de cada varredura**. A legitimidade da ferramenta não elimina o risco de analisar o equipamento errado.
 

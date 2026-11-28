@@ -7,7 +7,7 @@
 
 ## 1. Objetivo e abordagem
 
-Reuni o que aprendi e os testes que fiz na sala *Linux Shells*. Observei a saída dos comandos, investiguei os erros e repeti os testes depois de corrigir os problemas.
+Neste relatório, registro os conhecimentos adquiridos e **os testes que realizei** durante a sala *Linux Shells*, com atenção à compreensão da sintaxe, à investigação de erros e às aplicações em Segurança da Informação. Em vez de somente executar comandos para concluir as tarefas, segui o laboratório passo a passo: observar a saída, compreender o comportamento do shell, corrigir o problema e retestar.
 
 **Nota de ética:** não são publicadas flags, credenciais nem respostas diretas dos desafios. Caminhos de laboratório e exemplos ilustrativos são utilizados quando necessários para explicar o método.
 
@@ -216,7 +216,7 @@ bash -n /home/user/flag_hunt.sh
 - A ausência de mensagens após `bash -n` indicou que não foram encontrados erros de sintaxe.
 - O script executou e encontrou uma correspondência, mas algumas tentativas de leitura de logs retornaram `Permission denied`.
 
-O laboratório orientava executar a busca com privilégios administrativos para acessar arquivos protegidos. Conferi o script e executei o comando:
+O laboratório orientava executar a busca com privilégios administrativos para acessar arquivos protegidos. Após conferir o script, utilizei:
 
 ```bash
 sudo /home/user/flag_hunt.sh
@@ -228,7 +228,7 @@ O segundo teste concluiu sem os erros anteriores de acesso e apontou o arquivo r
 
 ### 6.4 Investigação do arquivo identificado
 
-Para examinar o arquivo apontado pela busca, usei:
+Para examinar o arquivo apontado pela busca e facilitar a análise da evidência, utilizei:
 
 ```bash
 sudo cat -n /var/log/<arquivo-identificado>.log
@@ -330,6 +330,6 @@ Porque valores embutidos no código podem ser lidos por quem tiver acesso ao arq
 
 ### Registro e escopo
 
-Reuni neste relatório os exercícios que fiz e as saídas que observei na sala *Linux Shells*. Reconstituí ou sanitizei alguns trechos para publicação e omiti flags e credenciais do laboratório.
+Neste documento, reúno os exercícios e as saídas que observei durante a prática na sala *Linux Shells* do TryHackMe. Alguns trechos foram **reconstituídos ou sanitizados para publicação**; não devem ser confundidos com uma transcrição literal de todos os arquivos da máquina. Nenhuma flag ou credencial de laboratório foi incluída.
 
 **Próxima etapa da jornada:** aplicar esses fundamentos a atividades de análise de logs, triagem de eventos e automações defensivas em ambientes autorizados.
