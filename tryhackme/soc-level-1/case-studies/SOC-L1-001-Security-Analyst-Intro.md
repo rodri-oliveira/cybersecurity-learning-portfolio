@@ -6,7 +6,7 @@
 
 A atividade reproduz a rotina de um analista de segurança em um turno de trabalho: passagem de turno, consulta de inteligência de ameaças, priorização de alertas, investigação inicial, escalonamento e documentação.
 
-O objetivo foi interpretar as evidências apresentadas pela simulação e justificar as decisões de triagem. Não houve coleta independente de logs brutos, execução de comandos ou consulta externa de reputação.
+Meu objetivo foi interpretar as evidências apresentadas pela simulação e justificar as decisões de triagem. Não coletei logs brutos de forma independente, não executei comandos e não consultei fontes externas de reputação.
 
 ## 2. Resumo operacional
 
@@ -29,7 +29,7 @@ O painel final da Task 2 informa 12 alertas triados, uma ameaça encontrada e um
 | Failed VPN login ×3 | Baixa |
 | Antivirus definition update | Baixa |
 
-A fila foi organizada por importância, não por ordem de chegada ou facilidade de encerramento. Em produção, a prioridade também dependeria da criticidade do ativo, do impacto potencial e do contexto do usuário.
+Organizei a fila por importância, não por ordem de chegada ou facilidade de encerramento. Em produção, a prioridade também dependeria da criticidade do ativo, do impacto potencial e do contexto do usuário.
 
 A consulta de notícias destacou vulnerabilidades críticas em AD FS e SharePoint. A orientação do exercício era priorizar alertas relacionados e verificar o estado das correções de segurança em serviços expostos à internet. Não foram fornecidos identificadores CVE nem evidências de exploração na organização simulada.
 
@@ -57,7 +57,7 @@ A reputação acima foi fornecida pelo exercício, não verificada em fontes ext
 
 A localização incomum motivou a investigação, mas não foi tratada isoladamente como prova de ataque. A presença de um nó de saída Tor indica que o endereço observado pode não corresponder à localização real da origem. O uso de Tor, por si só, não demonstra intenção maliciosa.
 
-Foram selecionadas as três evidências solicitadas pela simulação para justificar o escalonamento: nó de saída Tor conhecido, pontuação de ameaça elevada e classificação de reputação maliciosa. A pontuação e a classificação são resultados da mesma consulta, não necessariamente fontes independentes.
+Selecionei as três evidências solicitadas pela simulação para justificar o escalonamento: nó de saída Tor conhecido, pontuação de ameaça elevada e classificação de reputação maliciosa. A pontuação e a classificação são resultados da mesma consulta, não necessariamente fontes independentes.
 
 **Disposição:** alerta suspeito escalonado para revisão; prioridade alta. A simulação contabilizou uma ameaça encontrada, mas as evidências disponíveis não confirmam comprometimento efetivo da conta.
 
@@ -123,11 +123,11 @@ O painel apresentou cinco alertas abertos, dois críticos e três de outras grav
 | 27/11/2026 13:56 | Média | Múltiplas falhas de autenticação da conta de serviço de automação |
 | 27/11/2026 13:46 | Baixa | Erro de autenticação por senha expirada da conta de automação |
 
-A prioridade foi atribuída aos dois eventos críticos devido à sequência temporal e ao IP comum. A hipótese de força bruta seguida de acesso indevido é plausível, mas não comprovada sem registros originais de autenticação. Os demais alertas não foram investigados individualmente nesta atividade.
+Priorizei os dois eventos críticos devido à sequência temporal e ao IP comum. A hipótese de força bruta seguida de acesso indevido é plausível, mas não comprovada sem registros originais de autenticação. Não investiguei os demais alertas individualmente nesta atividade.
 
 ### Enriquecimento do indicador
 
-A consulta ao IP Hunter (ferramenta simulada de reputação de IP) retornou:
+Consultei o IP Hunter (ferramenta simulada de reputação de IP) e obtive:
 
 | Atributo | Resultado exibido |
 | --- | --- |
@@ -145,13 +145,13 @@ Essas informações pertencem ao cenário educacional e não foram validadas em 
 
 **Gravidade inicial: crítica, conforme painel.** A combinação de tentativas não autorizadas, autenticação bem-sucedida e reputação maliciosa no cenário justifica investigação prioritária. A existência de uma sessão SSH não demonstra, por si só, que houve execução de comandos maliciosos ou comprometimento persistente.
 
-O caso foi encaminhado a Will Griffin, Senior Security Analyst (analista de segurança sênior), pelo Team Chat da simulação. A mensagem apresentou o IP, a autenticação bem-sucedida e o resultado da consulta de reputação. O analista sênior aceitou liderar a investigação; a interface avançou para a etapa de contenção.
+Encaminhei o caso a Will Griffin, Senior Security Analyst (analista de segurança sênior), pelo Team Chat da simulação. A mensagem apresentou o IP, a autenticação bem-sucedida e o resultado da consulta de reputação. O analista sênior aceitou liderar a investigação; a interface avançou para a etapa de contenção.
 
 ### Contenção
 
-A simulação autorizou adicionar `221.181.185.159` à lista de bloqueio do firewall (mecanismo de filtragem de tráfego). O participante confirmou a conclusão da atividade; a tela final do bloqueio não foi disponibilizada para conferência independente. O comentário sugerido foi `Successful SSH login from malicious IP`, sem confirmação de que esse texto foi gravado.
+A simulação autorizou adicionar `221.181.185.159` à lista de bloqueio do firewall (mecanismo de filtragem de tráfego). Concluí a atividade de bloqueio, mas não preservei a tela final de confirmação. O comentário sugerido foi `Successful SSH login from malicious IP`; não tenho registro de que esse texto foi gravado.
 
-**Disposição:** alerta crítico escalonado e contenção reportada como concluída no laboratório. Investigação do possível comprometimento permanece pendente no cenário. O bloqueio de um IP não comprova encerramento de sessões existentes nem erradicação da ameaça.
+**Disposição:** alerta crítico escalonado e contenção concluída no laboratório, sem captura final. Investigação do possível comprometimento permanece pendente no cenário. O bloqueio de um IP não comprova encerramento de sessões existentes nem erradicação da ameaça.
 
 ### Recomendações para produção (não executadas)
 
@@ -170,10 +170,10 @@ A simulação autorizou adicionar `221.181.185.159` à lista de bloqueio do fire
 - Event correlation: relação entre alerta e mudança operacional documentada.
 - False positive analysis: distinção entre atividade suspeita e causa legítima.
 - Escalation and shift handover: encaminhamento e transferência de contexto.
-- Containment: bloqueio autorizado de indicador de rede em ambiente simulado, com conclusão reportada pelo participante.
+- Containment: bloqueio autorizado de indicador de rede em ambiente simulado, sem captura final preservada.
 
-O exercício foi guiado e não demonstrou operação independente de SIEM, análise de logs brutos ou resposta efetiva em produção. Essas competências deverão ser aprofundadas em laboratórios posteriores.
+Realizei o exercício com orientação. Ainda preciso aprofundar a operação independente de SIEM, a análise de logs brutos e a resposta a incidentes em laboratórios posteriores.
 
 ## Referência
 
-TryHackMe — Security Analyst Intro, trilha SOC Level 1. Evidências: telas do diário interativo e painel de encerramento da Task 2; painel SOC, IP Hunter, Team Chat e formulário de bloqueio da Task 3; confirmação textual do participante sobre a conclusão. Flags omitidas deliberadamente.
+TryHackMe — Security Analyst Intro, trilha SOC Level 1. Evidências: telas do diário interativo e painel de encerramento da Task 2; painel SOC, IP Hunter, Team Chat e formulário de bloqueio da Task 3; conclusão do bloqueio registrada sem captura final. Flags omitidas deliberadamente.

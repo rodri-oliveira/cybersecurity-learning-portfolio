@@ -5,6 +5,8 @@
 **Status:** [em andamento / concluído]  
 **Data:** [AAAA-MM-DD]
 
+Redigir o relato em primeira pessoa do singular para ações, decisões e aprendizados; usar linguagem objetiva para conceitos e resultados. Informar se a prática foi guiada ou independente, sem atribuir a mim ações não realizadas.
+
 ## 1. Objetivo
 
 Descrever o que pretendo compreender ou verificar, sem antecipar resultados.

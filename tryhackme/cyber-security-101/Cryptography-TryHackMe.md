@@ -6,7 +6,7 @@
 **Ambiente:** TryHackMe AttackBox (Linux)  
 **Objetivo profissional:** SOC Analyst Jr / Blue Team
 
-> Este documento registra exercícios realizados em laboratório autorizado. Senhas recuperadas, passphrases, flags e hashes de desafios foram intencionalmente omitidos.
+> Neste documento, registro os exercícios que realizei em laboratório autorizado. Senhas recuperadas, passphrases, flags e hashes de desafios foram intencionalmente omitidos.
 
 ## Sumário
 
@@ -208,7 +208,7 @@ Uma **passphrase SSH** não é necessariamente a senha de login do usuário no L
 | Task 10 | RAR5: senha recuperada e arquivo interno identificado |
 | Task 11 | Chave SSH: passphrase recuperada (`1g`) |
 
-O relatório documenta resultados observados no terminal; não inventa capturas de tela ou comprovações. A conclusão da trilha foi informada pelo estudante e não corresponde a uma verificação independente do progresso na plataforma.
+Registrei os resultados observados no terminal. Concluí a seção, mas não incluí uma captura do progresso na plataforma.
 
 ## 7. Aplicações para SOC
 

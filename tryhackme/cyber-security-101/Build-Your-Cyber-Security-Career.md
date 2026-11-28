@@ -189,7 +189,7 @@ Essas competências complementam os estudos anteriores de ferramentas defensivas
 
 - Os exercícios desta seção foram predominantemente conceituais; não houve implantação de SIEM, EDR ou infraestrutura de segurança.
 - Os desafios cronometrados exigiram novas tentativas. Uma tabela de revisão permitiu reduzir a dependência do envio de capturas durante a contagem regressiva.
-- A conclusão da seção foi informada pelo estudante; não houve verificação independente de certificado ou de progresso na plataforma.
+- Concluí a seção; este relatório não inclui comprovante de certificação ou captura do progresso na plataforma.
 - O registro das atividades de Security Principles é parcial para os tópicos posteriores à ISO/IEC 19249.
 - Nenhuma flag, senha ou credencial foi incluída neste documento.
 

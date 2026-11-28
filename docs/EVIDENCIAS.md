@@ -2,6 +2,10 @@
 
 **Objetivo:** demonstrar capacidade de observar, investigar e comunicar resultados sem expor dados confidenciais.
 
+## Voz narrativa
+
+Registro minhas ações e decisões em primeira pessoa, preservando a distinção entre exercício guiado, prática independente, evidência observada, hipótese e recomendação. Não atribuo a mim ações executadas apenas pela simulação.
+
 ## Estrutura recomendada
 
 | Campo | Como preencher |

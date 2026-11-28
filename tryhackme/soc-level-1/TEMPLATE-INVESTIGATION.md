@@ -2,6 +2,8 @@
 
 > Laboratório educacional autorizado. Identificar a origem e se a atividade foi guiada ou independente. Não representa experiência profissional.
 
+Escrever em primeira pessoa do singular ao relatar minhas decisões e ações, sem transformar procedimentos recomendados em ações executadas. Manter conceitos e evidências objetivas em linguagem técnica.
+
 ## 1. Escopo e objetivo
 
 - Sala, ambiente, data e modalidade:

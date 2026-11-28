@@ -6,9 +6,9 @@
 **Período:** 08–10/11/2026  
 **Ambiente:** TryHackMe AttackBox, navegador Firefox e aplicações didáticas autorizadas  
 **Objetivo profissional:** SOC Analyst Jr. / Blue Team  
-**Status:** módulo concluído, conforme informado pelo estudante.
+**Status:** módulo concluído.
 
-> **Ética, evidências e privacidade:** este relatório reúne os registros da conversa principal e de outra conversa em que parte dos exercícios foi estudada. Apenas ações com evidências disponíveis são apresentadas como execução confirmada. Senhas, flags, tokens de autenticação e respostas de desafios foram intencionalmente omitidos. Endereços IP do laboratório são temporários e não servem como alvos permanentes.
+> **Ética, evidências e privacidade:** reúno neste relatório meus registros de estudo e prática. Distingo ações com evidências preservadas de conceitos estudados. Senhas, flags, tokens de autenticação e respostas de desafios foram intencionalmente omitidos. Endereços IP do laboratório são temporários e não servem como alvos permanentes.
 
 ## Sumário
 
@@ -33,9 +33,9 @@ O módulo apresentou os fundamentos de comunicação web, linguagens do navegado
 | Sala | Tópicos principais | Registro disponível |
 |---|---|---|
 | **Web Application Basics** | Front-end/back-end, URL, HTTP, headers, cookies, códigos de status, cabeçalhos de segurança, API | Exercícios e respostas confirmados ao longo das Tasks 1–10; prática GET e POST observada |
-| **JavaScript Essentials** | Variáveis, console, scripts internos/externos, DOM, diálogos, validação de cliente e minificação | Histórico recuperado de outra conversa; saídas específicas disponíveis em parte |
+| **JavaScript Essentials** | Variáveis, console, scripts internos/externos, DOM, diálogos, validação de cliente e minificação | Registros de estudo; saídas específicas preservadas em parte |
 | **SQL Fundamentals** | Bancos relacionais, MySQL, SQL, CRUD, cláusulas, operadores e funções | Acesso MySQL e prática CRUD documentados; parte das consultas posteriores aparece apenas como exercício explicado |
-| **Burp Suite: The Basics** | Proxy, FoxyProxy, Site map, Scope, interceptação HTTPS, edição de requisições e XSS | Prints e saídas práticas confirmados; conclusão informada pelo estudante |
+| **Burp Suite: The Basics** | Proxy, FoxyProxy, Site map, Scope, interceptação HTTPS, edição de requisições e XSS | Prints e saídas práticas confirmados; conclusão do exercício registrada |
 
 **Separação de funções:** um analista SOC N1 normalmente investiga logs e alertas e escala incidentes; o Burp Suite é principalmente uma ferramenta de teste de segurança web. Conhecer o Burp ajuda a compreender o tráfego e as técnicas que podem aparecer em alertas, mas não autoriza testes ativos em sites de terceiros.
 
@@ -118,14 +118,14 @@ Na Task 10, a aplicação simulou requisições HTTP a uma API:
 | Operação | Endpoint | Objetivo | Evidência |
 |---|---|---|---|
 | `GET` | `/api/users` | Recuperar lista de usuários | Resposta `200 OK` e tabela HTML com Alice, Bob e Charlie; desafio validado |
-| `POST` | `/api/user/2` | Alterar país de Bob de `UK` para `US` | Corpo `country=US` observado, `Content-Length: 9`; segunda pergunta confirmada pelo estudante |
+| `POST` | `/api/user/2` | Alterar país de Bob de `UK` para `US` | Corpo `country=US` observado, `Content-Length: 9`; segunda questão concluída |
 | `DELETE` | `/api/user/2` | Solicitar exclusão de Bob | Método e destino configurados e envio orientado; não há saída da resposta final preservada |
 
 **Lição:** o método HTTP, o caminho, os cabeçalhos e o corpo desempenham funções diferentes. Uma requisição pode estar correta na sintaxe, mas seu processamento depende das validações e da lógica do servidor.
 
 ## 3. JavaScript Essentials
 
-> Conteúdo recuperado de outra conversa. Há prática confirmada para alguns itens, mas não há registro completo de todas as saídas nem necessidade de repetir respostas de desafios.
+> Registros de estudo e prática. Preservei evidências de parte dos exercícios, mas não todas as saídas.
 
 ### 3.1 Variáveis, operações e console
 
@@ -181,7 +181,7 @@ A sala também abordou condicionais e a possibilidade de contornar validações 
 
 ## 4. SQL Fundamentals
 
-> Conteúdo recuperado de outra conversa, distinguindo comandos com execução observada de exemplos apresentados para entendimento.
+> Distingo os comandos cuja execução observei dos exemplos que utilizei para estudar os conceitos.
 
 ### 4.1 Modelo de dados
 
@@ -308,7 +308,7 @@ Durante a navegação, a página de produtos e o formulário de suporte foram ob
 | Tamanho registrado | 215 bytes |
 | `Referer` | Página `/ticket/` |
 | `Content-Type` da resposta | `text/plain` |
-| Resultado | Resposta inspecionada, e desafio confirmado pelo estudante; flag omitida |
+| Resultado | Resposta inspecionada, e conclusão do desafio registrada; flag omitida |
 
 **Diagnóstico:** a presença de um endpoint incomum foi verificada pelo *Site map*, sem depender de tentativas aleatórias de URL. Um painel `Response` inicialmente vazio não provava ausência de conteúdo; após a navegação e nova captura, uma resposta foi observada.
 
@@ -395,7 +395,7 @@ O teste demonstrou execução de script na aplicação do laboratório; **não d
 | Endpoint incomum encontrado no Site map | Investigar o contexto da requisição, inclusive o `Referer`, antes de concluir |
 | Confusão sobre o papel do Burp no SOC | Diferenciar investigação defensiva baseada em logs de testes ativos autorizados |
 | Questão de configuração do Burp com respostas `yea/nay` | Ler literalmente o formato solicitado, sem assumir `yes/no` |
-| Erros SQL 1064 e 1193 na outra conversa | Revisar sintaxe e executar instruções completas (`UPDATE ... SET ... WHERE ...`) |
+| Erros SQL 1064 e 1193 durante a prática | Revisar sintaxe e executar instruções completas (`UPDATE ... SET ... WHERE ...`) |
 
 ## 9. Glossário de comandos, métodos e siglas
 
@@ -460,23 +460,23 @@ O teste demonstrou execução de script na aplicação do laboratório; **não d
 
 ## 11. Evidências, limitações e conclusão
 
-### Evidências observadas ou confirmadas pelo estudante
+### Evidências que registrei
 
 - Exercício HTTP GET retornando `200 OK` e lista de usuários no simulador de API.
 - Exercício POST enviado com `country=US` para atualizar o registro didático; questão validada.
-- Prática de criação e manipulação de tabela de livros no MySQL, incluindo correção de erros de SQL, recuperada de outra conversa.
+- Prática de criação e manipulação de tabela de livros no MySQL, incluindo correção de erros de SQL, registrada durante os estudos.
 - DOM em JavaScript alterado para mostrar o resultado de uma soma.
 - FoxyProxy ativado, listener Burp `127.0.0.1:8080`, requisição `GET` interceptada e encaminhada.
 - Site map de Bastion Hosting mapeado, endpoint incomum com `200 OK` e resposta analisada.
 - Scope configurado, e requisição do laboratório efetivamente interceptada após ativar a regra.
 - `POST /ticket/` modificado em laboratório e alerta JavaScript de teste efetivamente exibido no Firefox.
-- Conclusão do módulo Web Hacking comunicada pelo estudante.
+- Concluí o módulo Web Hacking.
 
 ### Limitações
 
-- A conversa anterior com parte de JavaScript/SQL foi recuperada por registros de contexto, não por uma transcrição integral de todas as telas; por isso algumas seções são apresentadas como conceitos abordados.
+- Não preservei todas as telas das atividades de JavaScript e SQL; por isso, apresento algumas seções como conceitos estudados.
 - A Task 10 de Web Application Basics não possui, no histórico recuperado, resposta final do `DELETE` para documentação detalhada.
-- A conclusão geral do módulo foi **informada pelo estudante**; este documento não verifica independentemente o painel de progresso do TryHackMe.
+- Concluí o módulo, mas não incluí uma captura do painel de progresso do TryHackMe.
 - O resultado da demonstração XSS comprova a execução de uma janela de alerta no contexto do laboratório, não um incidente real.
 
 ### Conclusão

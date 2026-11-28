@@ -39,13 +39,13 @@ Documentação de aprendizado — não representa experiência profissional pré
 - Documentação de evidências e interpretação inicial de eventos.
 - Fundamentos de detecção e resposta a incidentes.
 
-**SIEM, EDR e SOAR:** objetivos de estudo futuros, não experiência prática comprovada neste repositório.
+**SIEM e EDR:** fundamentos e exercícios em interfaces simuladas; pretendo aprofundar a prática em ferramentas reais de laboratório. **SOAR:** objetivo de estudo futuro.
 
-Use o [modelo de relatório técnico](TEMPLATE-RELATORIO.md) para fundamentos e o [modelo de investigação SOC](tryhackme/soc-level-1/TEMPLATE-INVESTIGATION.md) para estudos de caso. Consulte também a [convenção de commits](docs/COMMITS.md).
+Utilizo o [modelo de relatório técnico](TEMPLATE-RELATORIO.md) para fundamentos e o [modelo de investigação SOC](tryhackme/soc-level-1/TEMPLATE-INVESTIGATION.md) para estudos de caso. Sigo também a [convenção de commits](docs/COMMITS.md).
 
 ## Padrão dos relatórios
 
-Cada relatório deve documentar, quando aplicável:
+Nos meus relatórios, documento em primeira pessoa minhas ações e decisões, mantendo a linguagem técnica impessoal para conceitos e resultados objetivos. Distingo exercícios guiados de atividades independentes. Registro, quando aplicável:
 
 1. Objetivo e escopo do exercício.
 2. Ambiente autorizado e ferramentas.

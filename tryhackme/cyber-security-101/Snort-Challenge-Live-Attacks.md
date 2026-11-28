@@ -6,9 +6,9 @@
 
 ## 1. Objetivo
 
-Investigar tráfego suspeito em dois cenários simulados, identificar a comunicação relacionada ao ataque, criar regras personalizadas no Snort e executar a ferramenta no modo **IPS (Intrusion Prevention System — Sistema de Prevenção de Intrusão)**.
+Meu objetivo foi investigar tráfego suspeito em dois cenários simulados, identificar a comunicação relacionada ao ataque, criar regras personalizadas no Snort e executar a ferramenta no modo **IPS (Intrusion Prevention System — Sistema de Prevenção de Intrusão)**.
 
-Os cenários trabalhados foram:
+Trabalhei com dois cenários:
 
 1. **Task 2 — Ataque de força bruta:** múltiplas conexões ao serviço SSH.
 2. **Task 3 — Tráfego de saída suspeito:** comunicação associada, no contexto da sala, a uma possível *reverse shell*.
@@ -135,7 +135,7 @@ Snort successfully validated the configuration!
 
 Embora a sintaxe geral fosse validada, a regra `drop` não aparecia no conjunto carregado nessa execução passiva. O próprio arquivo local foi conferido com `cat -n` e continha a regra.
 
-Houve também uma tentativa incorreta com a opção `-R` para passar o caminho do arquivo de regras. Na versão utilizada, essa opção foi interpretada como **sufixo do arquivo PID**, resultando em `Invalid pidfile suffix`. A opção não foi utilizada na solução final.
+Também tentei incorretamente utilizar a opção `-R` para passar o caminho do arquivo de regras. Na versão utilizada, essa opção foi interpretada como **sufixo do arquivo PID**, resultando em `Invalid pidfile suffix`. A opção não foi utilizada na solução final.
 
 Outro contratempo foi um editor `nano` que permaneceu aberto com um bloqueio de edição. O processo foi identificado por `ps -fp 2366`; a edição foi retomada e a regra efetivamente salva.
 
@@ -165,7 +165,7 @@ O Snort processou **24.533 pacotes** em aproximadamente **5 minutos e 30 segundo
 
 ### 5.1 Identificação da máquina correta
 
-O primeiro comando `ip -br addr` foi executado inadvertidamente na AttackBox (`10.64.111.113`). A análise foi corrigida, passando para a máquina da **Task 3**, cujo `eth0` possuía o endereço `10.64.129.137`.
+Executei inicialmente `ip -br addr` na AttackBox (`10.64.111.113`) por engano. Corrigi a análise passando para a máquina da **Task 3**, cujo `eth0` possuía o endereço `10.64.129.137`.
 
 Comandos executados:
 
@@ -212,7 +212,7 @@ A ação `drop` restringiu a regra ao fluxo identificado: origem, destino, proto
 
 ### 5.4 Execução e observações
 
-Foi executado novamente:
+Executei novamente:
 
 ```bash
 sudo snort -Q --daq afpacket -i eth0:eth1 -c /etc/snort/snort.conf -A full -l /var/log/snort

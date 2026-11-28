@@ -9,7 +9,7 @@
 
 ## 1. Visão geral
 
-Este relatório documenta a análise e a exploração controlada de uma aplicação web Python em um laboratório do TryHackMe. O exercício envolveu reconhecimento de serviços, revisão de código-fonte disponibilizado pela aplicação, identificação de execução insegura de expressões, obtenção de uma sessão remota, análise de permissões Linux e investigação de um mecanismo de backup que seguia links simbólicos.
+Neste relatório, documento a análise e a exploração controlada de uma aplicação web Python em um laboratório do TryHackMe. Durante o exercício, pratiquei reconhecimento de serviços, revisão de código-fonte disponibilizado pela aplicação, identificação de execução insegura de expressões, obtenção de uma sessão remota, análise de permissões Linux e investigação de um mecanismo de backup que seguia links simbólicos.
 
 **Escopo e ética:** todas as atividades descritas foram realizadas na máquina disponibilizada para treinamento. Não são publicadas flags, senhas, chaves de criptografia ou respostas de desafios. Endereços de IP usados durante a sessão foram substituídos por marcadores genéricos.
 
@@ -162,7 +162,7 @@ Conceitualmente:
 
 O laboratório permitiu testar a rotina e compreender a relação entre entrada conhecida, transformação XOR e resultado codificado. As credenciais e os valores criptográficos concretos foram omitidos.
 
-Para tornar a shell mais adequada a comandos interativos, foi utilizado:
+Para tornar a shell mais adequada a comandos interativos, utilizei:
 
 ```bash
 python3 -c 'import pty; pty.spawn("/bin/bash")'

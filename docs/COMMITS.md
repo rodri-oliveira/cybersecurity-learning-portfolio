@@ -1,6 +1,6 @@
 # Convenção de commits
 
-Adotamos Conventional Commits para novas alterações neste portfólio, sem reescrever commits anteriores.
+Adoto Conventional Commits para novas alterações neste portfólio, sem reescrever commits anteriores.
 
 Formato: `tipo(escopo): descrição curta`
 

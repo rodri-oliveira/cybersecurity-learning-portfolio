@@ -4,7 +4,7 @@
 
 ## 1. Visão geral
 
-Este relatório consolida o módulo **Defensive Security** da trilha Cyber Security 101 do TryHackMe, concluído em 14 de novembro de 2026. O objetivo foi desenvolver fundamentos de operações de segurança, investigação forense, resposta a incidentes e análise de logs, com foco na atuação de um analista SOC L1.
+Neste relatório, consolido o módulo **Defensive Security** da trilha Cyber Security 101 do TryHackMe, concluído em 14 de novembro de 2026. Meu objetivo foi desenvolver fundamentos de operações de segurança, investigação forense, resposta a incidentes e análise de logs, com foco na atuação de um analista SOC L1.
 
 ### Conteúdo estudado
 
@@ -223,7 +223,7 @@ A prática diferenciou presença de um arquivo de sua execução e apresentou a 
 
 Cenário: investigação de um sistema Windows comprometido, relacionado a um incidente de exfiltração de dados de um servidor de arquivos.
 
-Foi utilizado o **Event Viewer**, acessando `Windows Logs > Security > Filter Current Log` para filtrar os registros por Event ID.
+Utilizei o **Event Viewer**, acessando `Windows Logs > Security > Filter Current Log` para filtrar os registros por Event ID.
 
 | Event ID | Descrição |
 |---|---|

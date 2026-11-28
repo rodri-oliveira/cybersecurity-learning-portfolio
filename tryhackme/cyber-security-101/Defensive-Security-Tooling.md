@@ -15,7 +15,7 @@
 
 ## Objetivos
 
-Documentar atividades de análise estática, triagem de executáveis, investigação de memória e simulação de serviços de rede em laboratórios autorizados do TryHackMe. O foco é desenvolver competências aplicáveis à atuação como SOC Analyst L1, distinguindo evidências observadas, hipóteses e resultados apresentados pelo material didático.
+Meu objetivo foi documentar atividades de análise estática, triagem de executáveis, investigação de memória e simulação de serviços de rede em laboratórios autorizados do TryHackMe. Busquei desenvolver competências aplicáveis à atuação como SOC Analyst L1, distinguindo evidências observadas, hipóteses e resultados apresentados pelo material didático.
 
 O relatório não contém flags, senhas, amostras de malware ou scripts maliciosos completos. Os endereços externos suspeitos estão neutralizados (*defanged*). Os endereços privados de laboratório são temporários.
 
@@ -23,7 +23,7 @@ O relatório não contém flags, senhas, amostras de malware ou scripts malicios
 
 **Objetivo:** transformar e interpretar dados utilizando operações encadeadas (*recipes*), sem executar seu conteúdo.
 
-Foram estudadas operações de codificação e decodificação, representação binária e transformação de datas. Entre os resultados registrados estão a sequência binária `01001110`, a representação Base64 `TmljZSBSb29tIQ==` e a data `Sun 1 September 2024 00:40:58 UTC`. A operação `From Base85` também foi abordada; a sequência original não foi preservada no registro disponível.
+Estudei operações de codificação e decodificação, representação binária e transformação de datas. Entre os resultados registrados estão a sequência binária `01001110`, a representação Base64 `TmljZSBSb29tIQ==` e a data `Sun 1 September 2024 00:40:58 UTC`. A operação `From Base85` também foi abordada; a sequência original não foi preservada no registro disponível.
 
 A aplicação prática mais relevante para este módulo foi a desofuscação de uma macro VBA na sala REMnux, descrita adiante. Codificação não equivale a criptografia, e a recuperação de texto não implica execução do código.
 
@@ -40,7 +40,7 @@ capa.exe -j .\cryptbot.bin > cryptbot.json
 
 - `Get-FileHash`: calcula o hash do arquivo; `-Algorithm SHA256` seleciona o algoritmo.
 - `capa.exe`: ferramenta de identificação de capacidades; `-j` solicita saída JSON; `>` salva a saída em um arquivo.
-- O CAPA Web Explorer e sua caixa de pesquisa global foram utilizados para interpretar os resultados.
+- Utilizei o CAPA Web Explorer e sua caixa de pesquisa global para interpretar os resultados.
 
 **SHA-256 registrado:** `AE7BC6B6F6ECB206A7B957E4BB86E0D11845C5B2D9F7A00A482BEF63B567CE4C`
 
@@ -78,7 +78,7 @@ oledump.py possible_malicious.docx
 
 O marcador `M` identifica código VBA; `m` indica um fluxo contendo apenas atributos de macro. O segundo documento apresentava estrutura OLE binária apesar da extensão `.docx`.
 
-No Excel, foram observados o evento `Workbook_Open`, a variável `Sqtnew`, chamadas `Replace`, a criação de `WScript.Shell` e a chamada `Exec`. O CyberChef foi utilizado com duas operações `Find / Replace`, em modo `SIMPLE STRING`, para remover os caracteres de ofuscação conforme a lógica da macro.
+No Excel, observei o evento `Workbook_Open`, a variável `Sqtnew`, chamadas `Replace`, a criação de `WScript.Shell` e a chamada `Exec`. Utilizei o CyberChef com duas operações `Find / Replace`, em modo `SIMPLE STRING`, para remover os caracteres de ofuscação conforme a lógica da macro.
 
 A análise revelou referências ao PowerShell, execução em janela oculta, política de execução `bypass`, criação de arquivo temporário, `Invoke-WebRequest` e `Start-Process`. A intenção inferida era baixar e iniciar um executável remoto. O script apresentava um caractere de substituição de codificação; não foi reparado nem executado.
 
@@ -280,7 +280,7 @@ Para responder às questões, foram utilizadas as capturas fornecidas pelo TryHa
 | Porta | TCP 81 (`hosts2-ns`) |
 | Estado | SYN_SENT |
 
-`SYN_SENT` indica uma tentativa de estabelecimento de conexão TCP, não uma sessão confirmada de comando e controle. Os PIDs das diferentes capturas didáticas podem variar. A amostra não foi executada durante o procedimento acompanhado; a comunicação e o processo pai não foram reproduzidos localmente.
+`SYN_SENT` indica uma tentativa de estabelecimento de conexão TCP, não uma sessão confirmada de comando e controle. Os PIDs das diferentes capturas didáticas podem variar. Não executei a amostra durante o exercício guiado; a comunicação e o processo pai não foram reproduzidos localmente.
 
 ## Indicadores de comprometimento
 
