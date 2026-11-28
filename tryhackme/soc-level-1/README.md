@@ -7,6 +7,7 @@ Aqui registro meus laboratórios educacionais da trilha SOC Level 1 do TryHackMe
 | 001 | [Security Analyst Intro](case-studies/SOC-L1-001-Security-Analyst-Intro.md) | Priorização, reputação de IP, escalonamento, falso positivo e contenção de acesso SSH | Simulação guiada |
 | 003 | [Humans as Attack Vectors](case-studies/SOC-L1-003-Humans-as-Attack-Vectors.md) | Engenharia social, phishing, contenção e políticas de segurança | Simulação guiada e decisões individuais |
 | 004 | [Systems as Attack Vectors](case-studies/SOC-L1-004-Systems-as-Attack-Vectors.md) | Vulnerabilidades, configurações inseguras, cadeia de suprimentos e remediação | Simulação guiada e decisões individuais |
+| 005 | [SOC L1 Alert Triage](case-studies/SOC-L1-005-Alert-Triage.md) | Priorização, análise contextual, veredito e encerramento | Simulação guiada e revisão conceitual |
 
 ## Padrão
 
