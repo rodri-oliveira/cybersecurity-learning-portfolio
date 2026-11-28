@@ -4,13 +4,23 @@ Portfólio de estudos e laboratórios para minha transição a **Analista de Seg
 
 Registro meu aprendizado com o método **conceito → comando → execução → interpretação → relatório**. Distingo o que observei em laboratório das hipóteses que ainda preciso verificar. Minha prática em SOC até aqui é de laboratório.
 
-## Relatórios publicados
+## Relatos de estudo e laboratório
 
-| Sala | Tema | Registro |
-| --- | --- | --- |
-| [Active Directory Basics](tryhackme/cyber-security-101/active-directory-basics.md) | Domínios, OUs, GPOs, autenticação e delegação | Relatório disponível |
+Nestes relatos, descrevo o que estudei, o que testei em laboratório e o que aprendi com os resultados.
 
-O índice destaca relatórios disponíveis no portfólio.
+| Relato | Tema |
+| --- | --- |
+| [Active Directory Basics](tryhackme/cyber-security-101/active-directory-basics.md) | Domínios, OUs, GPOs, autenticação e delegação |
+| [Linux Shells](tryhackme/cyber-security-101/Linux-Shells.md) | Bash, permissões e investigação de logs |
+| [Networking](tryhackme/cyber-security-101/Networking.md) | Protocolos de rede e análise de tráfego |
+| [Cryptography](tryhackme/cyber-security-101/Cryptography-TryHackMe.md) | Hashing e segurança de senhas |
+| [Exploitation Basics](tryhackme/cyber-security-101/Exploitation-Basics.md) | Fundamentos de exploração e implicações defensivas |
+| [Web Hacking](tryhackme/cyber-security-101/Web-Hacking.md) | HTTP, aplicações web e segurança no navegador |
+| [Offensive Security Tooling — Devie](tryhackme/cyber-security-101/Offensive-Security-Tooling-Devie.md) | Revisão de código, permissões Linux e riscos em rotinas de backup |
+| [Defensive Security](tryhackme/cyber-security-101/Defensive-Security.md) | Triagem em SOC, forense, resposta a incidentes e logs |
+| [Snort Challenge — Live Attacks](tryhackme/cyber-security-101/Snort-Challenge-Live-Attacks.md) | Análise de tráfego e regras de detecção e prevenção |
+| [Defensive Security Tooling](tryhackme/cyber-security-101/Defensive-Security-Tooling.md) | Análise estática, triagem de executáveis e investigação de memória |
+| [Build Your Cyber Security Career](tryhackme/cyber-security-101/Build-Your-Cyber-Security-Career.md) | Princípios de segurança e carreira em Blue Team |
 
 ## Trilhas de estudo
 
@@ -27,7 +37,7 @@ O índice destaca relatórios disponíveis no portfólio.
 - Documentação de evidências e interpretação inicial de eventos.
 - Fundamentos de detecção e resposta a incidentes.
 
-**SIEM, EDR e SOAR:** objetivos de estudo futuros, não experiência prática comprovada neste repositório.
+Já pratiquei triagem de alertas e contenção de incidentes em interfaces simuladas de SIEM e EDR. Quero aprofundar essas práticas e estudar SOAR.
 
 Uso o [modelo de relatório técnico](TEMPLATE-RELATORIO.md) para documentar o que pratiquei e as evidências que sustentam minhas conclusões.
 
@@ -45,7 +55,7 @@ Não publico flags, gabaritos, credenciais ou dados de terceiros. Evidências br
 
 ## Próximos passos
 
-Revisar e publicar, individualmente, os relatórios pendentes de atividades já realizadas; evoluir a análise de logs e alertas; ampliar práticas de laboratório Blue Team.
+Quero aprofundar a análise de logs e alertas e documentar as próximas investigações de laboratório Blue Team.
 
 ---
 
