@@ -8,7 +8,7 @@
 
 Investigar tráfego suspeito em dois cenários simulados, identificar a comunicação relacionada ao ataque, criar regras personalizadas no Snort e executar a ferramenta no modo **IPS (Intrusion Prevention System — Sistema de Prevenção de Intrusão)**.
 
-Os cenários trabalhados foram:
+Investiguei dois cenários:
 
 1. **Task 2 — Ataque de força bruta:** múltiplas conexões ao serviço SSH.
 2. **Task 3 — Tráfego de saída suspeito:** comunicação associada, no contexto da sala, a uma possível *reverse shell*.
@@ -93,7 +93,7 @@ A captura filtrada registrou **27 pacotes de início de conexão (SYN)** em apro
 
 ### 4.3 Arquivo de regras e configuração
 
-As verificações executadas foram:
+Fiz as seguintes verificações:
 
 ```bash
 ls -l /etc/snort
@@ -137,7 +137,7 @@ Embora a sintaxe geral fosse validada, a regra `drop` não aparecia no conjunto 
 
 Houve também uma tentativa incorreta com a opção `-R` para passar o caminho do arquivo de regras. Na versão utilizada, essa opção foi interpretada como **sufixo do arquivo PID**, resultando em `Invalid pidfile suffix`. A opção não foi utilizada na solução final.
 
-Outro contratempo foi um editor `nano` que permaneceu aberto com um bloqueio de edição. O processo foi identificado por `ps -fp 2366`; a edição foi retomada e a regra efetivamente salva.
+O `nano` ficou aberto e bloqueou a edição. Identifiquei o processo com `ps -fp 2366`, retomei a edição e salvei a regra.
 
 ### 4.5 Execução em modo IPS
 
@@ -165,7 +165,7 @@ O Snort processou **24.533 pacotes** em aproximadamente **5 minutos e 30 segundo
 
 ### 5.1 Identificação da máquina correta
 
-O primeiro comando `ip -br addr` foi executado inadvertidamente na AttackBox (`10.64.111.113`). A análise foi corrigida, passando para a máquina da **Task 3**, cujo `eth0` possuía o endereço `10.64.129.137`.
+Executei primeiro `ip -br addr` na AttackBox (`10.64.111.113`) por engano. Corrigi a análise na máquina da **Task 3**, cuja interface `eth0` tinha o endereço `10.64.129.137`.
 
 Comandos que executei:
 
@@ -212,7 +212,7 @@ A ação `drop` restringiu a regra ao fluxo identificado: origem, destino, proto
 
 ### 5.4 Execução e observações
 
-Foi executado novamente:
+Executei novamente:
 
 ```bash
 sudo snort -Q --daq afpacket -i eth0:eth1 -c /etc/snort/snort.conf -A full -l /var/log/snort

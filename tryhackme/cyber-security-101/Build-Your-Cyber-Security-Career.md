@@ -187,10 +187,10 @@ Essas competências complementam os estudos anteriores de ferramentas defensivas
 
 ## 6. Limitações e lições aprendidas
 
-- Os exercícios desta seção foram predominantemente conceituais; não houve implantação de SIEM, EDR ou infraestrutura de segurança.
+- Trabalhei principalmente com conceitos. O módulo não incluiu implantação de SIEM, EDR ou infraestrutura de segurança.
 - Os desafios cronometrados exigiram novas tentativas. Uma tabela de revisão permitiu reduzir a dependência do envio de capturas durante a contagem regressiva.
 - O registro das atividades de Security Principles é parcial para os tópicos posteriores à ISO/IEC 19249.
-- Nenhuma flag, senha ou credencial foi incluída neste documento.
+- Omiti flags, senhas e credenciais.
 
 ## 7. Próximos passos
 
@@ -203,7 +203,7 @@ Essas competências complementam os estudos anteriores de ferramentas defensivas
 ## 8. Referências
 
 - TryHackMe — Cyber Security 101, seção Build Your Cyber Security Career: Training Impact on Teams, Security Principles e Careers in Cyber. Material didático e capturas utilizados durante as sessões de estudo.
-- ISO/IEC 19249:2017 — *Information technology — Security techniques — Catalogue of architectural and design principles for secure products, systems and applications*. Referência apresentada na sala; o texto integral da norma não foi consultado.
+- ISO/IEC 19249:2017 — *Information technology — Security techniques — Catalogue of architectural and design principles for secure products, systems and applications*. Referência apresentada na sala; não consultei o texto integral da norma.
 - [TryHackMe](https://tryhackme.com/)
 
 ---

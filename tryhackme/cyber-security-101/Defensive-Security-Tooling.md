@@ -23,7 +23,7 @@ O relatório não contém flags, senhas, amostras de malware ou scripts malicios
 
 **Objetivo:** transformar e interpretar dados utilizando operações encadeadas (*recipes*), sem executar seu conteúdo.
 
-Foram estudadas operações de codificação e decodificação, representação binária e transformação de datas. Entre os resultados registrados estão a sequência binária `01001110`, a representação Base64 `TmljZSBSb29tIQ==` e a data `Sun 1 September 2024 00:40:58 UTC`. A operação `From Base85` também foi abordada; a sequência original não foi preservada no registro disponível.
+Estudei operações de codificação e decodificação, representação binária e transformação de datas. Entre os resultados registrados estão a sequência binária `01001110`, a representação Base64 `TmljZSBSb29tIQ==` e a data `Sun 1 September 2024 00:40:58 UTC`. Também estudei a operação `From Base85` e fiquei sem a sequência original nas minhas anotações.
 
 A aplicação prática mais relevante para este módulo foi a desofuscação de uma macro VBA na sala REMnux, descrita adiante. Codificação não equivale a criptografia, e a recuperação de texto não implica execução do código.
 
@@ -78,7 +78,7 @@ oledump.py possible_malicious.docx
 
 O marcador `M` identifica código VBA; `m` indica um fluxo contendo apenas atributos de macro. O segundo documento apresentava estrutura OLE binária apesar da extensão `.docx`.
 
-No Excel, foram observados o evento `Workbook_Open`, a variável `Sqtnew`, chamadas `Replace`, a criação de `WScript.Shell` e a chamada `Exec`. O CyberChef foi utilizado com duas operações `Find / Replace`, em modo `SIMPLE STRING`, para remover os caracteres de ofuscação conforme a lógica da macro.
+No Excel, observei o evento `Workbook_Open`, a variável `Sqtnew`, chamadas `Replace`, a criação de `WScript.Shell` e a chamada `Exec`. Usei o CyberChef com duas operações `Find / Replace`, em modo `SIMPLE STRING`, para remover os caracteres de ofuscação conforme a lógica da macro.
 
 A análise revelou referências ao PowerShell, execução em janela oculta, política de execução `bypass`, criação de arquivo temporário, `Invoke-WebRequest` e `Start-Process`. A intenção inferida era baixar e iniciar um executável remoto. O script apresentava um caractere de substituição de codificação; não foi reparado nem executado.
 
@@ -98,9 +98,9 @@ sudo inetsim
 
 A configuração `dns_default_ip 10.66.136.23` foi ativada e validada. O HTTPS (443) iniciou corretamente. O HTTP (80) falhou, houve conflito de socket UDP no DNS e um aviso de opção desconhecida na linha 43. Essas falhas não foram corrigidas, pois o exercício HTTPS funcionou.
 
-O Firefox apresentou `MOZILLA_PKIX_ERROR_SELF_SIGNED_CERT`, compatível com o certificado autoassinado do servidor simulado. A exceção foi aceita exclusivamente dentro do laboratório.
+O Firefox apresentou `MOZILLA_PKIX_ERROR_SELF_SIGNED_CERT`, compatível com o certificado autoassinado do servidor simulado. Aceitei a exceção apenas no laboratório.
 
-Na AttackBox, foram realizadas solicitações HTTPS de arquivos simulados:
+Na AttackBox, fiz solicitações HTTPS de arquivos simulados:
 
 ```bash
 sudo wget https://10.66.136.23/second_payload.zip --no-check-certificate
@@ -108,7 +108,7 @@ sudo wget https://10.66.136.23/second_payload.ps1 --no-check-certificate
 ls -lh
 ```
 
-O parâmetro `--no-check-certificate` foi usado apenas no ambiente controlado. Os dois downloads retornaram HTTP `200 OK`, 258 bytes e `text/html`, evidenciando que a extensão do arquivo não determina seu conteúdo. Nenhuma amostra real foi executada.
+Usei o parâmetro `--no-check-certificate` apenas no ambiente controlado. Os dois downloads retornaram HTTP `200 OK`, 258 bytes e `text/html`, evidenciando que a extensão do arquivo não determina seu conteúdo. Não executei amostras reais.
 
 Após encerrar o INetSim com `Ctrl+C`, analisei os relatórios:
 
@@ -246,7 +246,7 @@ Confirmei no Process Explorer a relação `System` (PID 4) → `smss.exe` (PID 2
 
 **SHA-256:** `E9627EBAAC562067759681DCEBA8DDE8D83B1D813AF8181948C549E342F67C0E`
 
-Foram observados cabeçalho MZ, ausência de Rich Header, descrição REGEDIT, alta entropia e manifesto contendo `requestedExecutionLevel` com valor `requireAdministrator` e `uiAccess=false`.
+Observei cabeçalho MZ, ausência de Rich Header, descrição REGEDIT, alta entropia e manifesto contendo `requestedExecutionLevel` com valor `requireAdministrator` e `uiAccess=false`.
 
 A consulta VirusTotal foi desabilitada na configuração do PEStudio após erro de comunicação e demora no processamento. A listagem de `cryptominer.bin` apresentou 102 funções e uma sinalização de blacklist. Não foi comprovado que a consulta externa causava a demora.
 
@@ -264,7 +264,7 @@ Abri a amostra `possible_medusa.txt` no CFF Explorer sem executá-la.
 | MD5 | `646698572AFBBF24F50EC5681FEB2DB7` |
 | SHA-1 | `70530BC23BAD38E6AEE66CBB2C2F58A96A18FB79` |
 
-A divergência entre extensão `.txt` e formato PE32 foi confirmada. A questão sobre o campo `e_magic` foi abordada, mas não há captura local do valor desse campo no registro disponível.
+Confirmei a diferença entre a extensão `.txt` e o formato PE32. Estudei o campo `e_magic`, mas não guardei uma captura do valor.
 
 ### 4. Investigação de processos e rede
 
@@ -280,7 +280,7 @@ Usei as capturas fornecidas pelo TryHackMe para responder às questões:
 | Porta | TCP 81 (`hosts2-ns`) |
 | Estado | SYN_SENT |
 
-`SYN_SENT` indica uma tentativa de estabelecimento de conexão TCP, não uma sessão confirmada de comando e controle. Os PIDs das diferentes capturas didáticas podem variar. A amostra não foi executada durante o procedimento acompanhado; a comunicação e o processo pai não foram reproduzidos localmente.
+`SYN_SENT` indica uma tentativa de estabelecimento de conexão TCP, não uma sessão confirmada de comando e controle. Os PIDs das diferentes capturas didáticas podem variar. Não executei a amostra nem reproduzi localmente a comunicação ou a relação com o processo pai.
 
 ## Indicadores de comprometimento
 
@@ -300,7 +300,7 @@ Indicadores observados nas amostras ou apresentados pelo material didático; nã
 - Separei minhas observações dos exemplos fornecidos pela plataforma.
 - Alta entropia, nomes suspeitos, funções criptográficas e regiões RWX exigem contextualização; isoladamente, não comprovam atividade maliciosa.
 - Hashes idênticos podem relacionar arquivos renomeados; MD5 e SHA-1 não devem ser o único mecanismo de verificação contra adulterações intencionais.
-- O INetSim apresentou falhas de DNS/HTTP, mas o serviço HTTPS foi validado por requisições e relatórios.
+- O INetSim apresentou falhas de DNS e HTTP. Validei o HTTPS com requisições e relatórios.
 - O exercício não incluiu aquisição forense original, cadeia de custódia formal, contenção real ou execução de malware.
 - Minhas anotações de CyberChef e CAPA têm menos detalhes do que as de REMnux e FLARE-VM.
 - As salas Dig Dug e Training Impact on Teams não foram incluídas, por serem atividades distintas do módulo aqui documentado.

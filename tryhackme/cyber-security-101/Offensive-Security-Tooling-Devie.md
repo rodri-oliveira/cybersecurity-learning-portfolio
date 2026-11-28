@@ -11,7 +11,7 @@
 
 Neste laboratório do TryHackMe, analisei uma aplicação web Python e seus problemas de segurança. Investiguei a exposição de serviços, a avaliação insegura de expressões, as permissões Linux e o comportamento de uma rotina de backup com links simbólicos.
 
-**Escopo e ética:** todas as atividades descritas foram realizadas na máquina disponibilizada para treinamento. Não são publicadas flags, senhas, chaves de criptografia ou respostas de desafios. Endereços de IP usados durante a sessão foram substituídos por marcadores genéricos.
+**Escopo e ética:** fiz os exercícios na máquina de treinamento. Omiti flags, senhas, chaves de criptografia e respostas dos desafios. Substituí os IPs da sessão por marcadores genéricos.
 
 ### Objetivos de aprendizagem
 
@@ -200,7 +200,7 @@ O ponto mais relevante surgiu da comparação dos diretórios:
 /home/gordon/backups/
 ```
 
-Foram observados arquivos de relatórios com cópias recentes em `backups` e propriedade de `root`, indicando uma rotina de cópia com privilégios elevados. O mecanismo completo dessa rotina não foi inspecionado diretamente durante a sessão registrada.
+Encontrei cópias recentes dos relatórios em `backups`, com propriedade de `root`, o que indicava uma rotina de cópia com privilégios elevados. Não cheguei a inspecionar o mecanismo completo da rotina.
 
 ### Teste controlado de link simbólico
 
@@ -271,7 +271,7 @@ Essa distinção é importante para manter a documentação técnica fiel às ev
 ## 10. Aprendizados consolidados
 
 - **Reconhecimento não é exploração:** identificar um serviço é apenas o início; a exploração exige compreensão de seu comportamento.
-- **Código-fonte pode esclarecer uma falha:** a revisão de `app.py` e `bisection.py` foi determinante para localizar o risco do `eval()`.
+- **Revisão de código:** ao ler `app.py` e `bisection.py`, identifiquei o risco associado ao uso de `eval()`.
 - **Permissões devem ser interpretadas por proprietário, grupo e outros:** localizar um arquivo não significa poder lê-lo.
 - **Regras `sudo` precisam ser analisadas literalmente:** uma autorização para executar um script não equivale a acesso irrestrito.
 - **Codificação não é criptografia:** Base64 apenas representa dados; XOR com chave reutilizada pode oferecer proteção inadequada.

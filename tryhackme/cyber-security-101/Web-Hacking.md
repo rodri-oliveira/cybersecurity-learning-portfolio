@@ -65,7 +65,7 @@ https://exemplo.com/produtos/1?idioma=pt#detalhes
 | Query string | `?idioma=pt` | Parâmetros enviados na URL |
 | Fragment | `#detalhes` | Referência local a parte do documento; geralmente não é enviada ao servidor HTTP |
 
-Também foi estudado **typosquatting**: registrar endereços muito parecidos com domínios legítimos para aproveitar erros de digitação e enganar usuários.
+Também estudei **typosquatting**: registrar endereços muito parecidos com domínios legítimos para aproveitar erros de digitação e enganar usuários.
 
 ### 2.3 Estrutura de mensagens HTTP
 
@@ -175,7 +175,7 @@ let confirmed = confirm("Are you sure?");
 
 ### 3.4 Fluxo de controle, minificação e boas práticas
 
-A sala também abordou condicionais e a possibilidade de contornar validações executadas somente no cliente. Na atividade de código minificado, foram discutidos o alerta `Welcome to THM` e o valor de idade `21` identificados durante a análise.
+A sala também abordou condicionais e a possibilidade de contornar validações executadas somente no cliente. Na atividade de código minificado, analisei o alerta `Welcome to THM` e o valor de idade `21` identificados durante a análise.
 
 **Lições:** minificar não equivale a proteger segredos; código JavaScript entregue ao navegador pode ser inspecionado. Autorização, validação de dados e decisões sensíveis precisam ser verificadas no servidor. Não devem existir senhas ou segredos embutidos em JavaScript público.
 
@@ -201,7 +201,7 @@ USE task_4_db;
 SHOW TABLES;
 ```
 
-No ambiente de teste, também foi criado um banco de prática denominado `pratica_crud`, com uma tabela `books` para estudar operações de manipulação.
+No ambiente de teste, criei o banco `pratica_crud` e a tabela `books` para praticar operações de manipulação de dados.
 
 ### 4.3 CRUD — prática observada
 
@@ -224,7 +224,7 @@ DELETE FROM books WHERE id = 1;
 
 ### 4.4 Cláusulas, operadores e funções
 
-Nas tarefas seguintes foram tratados conceitos e consultas demonstrativas, sem resultados terminais preservados para cada uma:
+Nas tarefas seguintes, estudei conceitos e consultas de exemplo. Guardei apenas parte das saídas de terminal:
 
 | Recurso | Finalidade |
 |---|---|
@@ -250,11 +250,11 @@ Firefox → FoxyProxy → Burp Proxy → aplicação de laboratório
                          ← respostas ←
 ```
 
-Um **proxy** é um intermediário de comunicação. Dependendo da ferramenta e da configuração, pode encaminhar, registrar, filtrar ou permitir inspeção do tráfego. O Burp Suite foi utilizado para analisar e modificar requisições HTTP/HTTPS em um laboratório autorizado.
+Um **proxy** é um intermediário de comunicação. Dependendo da ferramenta e da configuração, pode encaminhar, registrar, filtrar ou permitir inspeção do tráfego. Usei o Burp Suite para analisar e modificar requisições HTTP/HTTPS em um laboratório autorizado.
 
 **Edições discutidas:** Community (gratuita e voltada a testes manuais), Professional (recursos avançados de teste), Enterprise (análise automatizada e recorrente em ambientes organizacionais).
 
-**Módulos:** `Proxy`, `Repeater`, `Intruder`, `Decoder`, `Comparer`, `Sequencer`; também foram estudados `Dashboard`, `Target`, `Site map`, `HTTP history`, `Event log` e `Extensions`.
+**Módulos:** `Proxy`, `Repeater`, `Intruder`, `Decoder`, `Comparer`, `Sequencer`. Também estudei `Dashboard`, `Target`, `Site map`, `HTTP history`, `Event log` e `Extensions`.
 
 ### 5.2 Inicialização na AttackBox
 
@@ -264,7 +264,7 @@ Um **proxy** é um intermediário de comunicação. Dependendo da ferramenta e d
 - Listener local confirmado no Burp: **`127.0.0.1:8080`**.
 - Firefox com extensão **FoxyProxy**, perfil pré-configurado **Burp**.
 
-O Firefox inicialmente alertou sobre um processo já em execução e sem resposta. Após fechar o aviso, foi possível utilizar a janela aberta e seguir a configuração sem reiniciar a AttackBox.
+O Firefox alertou que já havia um processo em execução e sem resposta. Fechei o aviso e continuei a configuração na janela aberta.
 
 ### 5.3 Interceptação e histórico
 
@@ -297,7 +297,7 @@ O laboratório forneceu um host didático, acessado em HTTP, e uma AttackBox sep
 /<ENDPOINT_ALEATORIO_DO_LABORATORIO>
 ```
 
-Durante a navegação, a página de produtos e o formulário de suporte foram observados. A partir do caminho `/ticket/`, o Burp registrou uma chamada a um endpoint de nome não descritivo.
+Durante a navegação, observei a página de produtos e o formulário de suporte. A partir do caminho `/ticket/`, o Burp registrou uma chamada a um endpoint de nome não descritivo.
 
 **Evidência confirmada desse endpoint:**
 
@@ -324,11 +324,11 @@ And | URL | Is in target scope
 
 **Prova prática:** com a interceptação geral ligada, uma requisição `GET /` ao host do laboratório ficou pausada.
 
-**Limite da conclusão:** isso demonstra a interceptação do **alvo dentro do escopo**; o histórico não preserva um teste isolado confirmando que todas as requisições fora do escopo passam sem pausa. **Histórico fora de escopo desabilitado** e **interceptação condicionada ao escopo** são controles diferentes.
+**Limite da conclusão:** isso demonstra a interceptação do **alvo dentro do escopo**; não guardei um teste isolado que confirme que todas as requisições fora do escopo passam sem pausa. **Histórico fora de escopo desabilitado** e **interceptação condicionada ao escopo** são controles diferentes.
 
 ### 6.3 HTTPS e autoridade certificadora
 
-A sala explicou como o Burp inspeciona tráfego HTTPS quando o cliente confia na autoridade certificadora local do Burp. Foram estudados:
+A sala explicou como o Burp inspeciona tráfego HTTPS quando o cliente confia na autoridade certificadora local do Burp. Estudei os seguintes pontos:
 
 - CA (*Certificate Authority*), certificados e TLS;
 - possíveis avisos de confiança do Firefox;

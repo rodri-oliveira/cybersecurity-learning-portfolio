@@ -154,9 +154,9 @@ fi
 - `&&`: exige que condições conectadas sejam verdadeiras.
 - `read`: coleta entradas de forma interativa.
 
-**Dificuldades reais:** ao editar o código no `nano`, ocorreram problemas de colagem, visualização e organização de quebras de linha. Foram praticados atalhos de salvamento, saída, seleção, corte e desfazer para corrigir o arquivo, sem presumir que toda distorção de tela correspondia a alteração do conteúdo.
+**Dificuldades:** tive problemas de colagem, visualização e quebras de linha ao editar o código no `nano`. Pratiquei atalhos de salvamento, saída, seleção, corte e desfazer. Assim, pude conferir se a diferença que eu via na tela correspondia a uma alteração do arquivo.
 
-**Testes concluídos:** houve uma tentativa com dados incorretos que retornou `Authentication Denied!!` e outra com dados válidos do laboratório que retornou a mensagem de sucesso.
+**Testes:** com dados incorretos, recebi `Authentication Denied!!`. Com os dados válidos do laboratório, recebi a mensagem de sucesso.
 
 > **Alerta de segurança:** comparar PIN e usuário diretamente com strings codificadas no script **não representa autenticação segura**. Segredos embutidos no código podem ser extraídos; `read` simples também exibe o PIN enquanto ele é digitado. Em sistemas reais, devem ser empregados controles apropriados de identidade, armazenamento seguro de credenciais e mecanismos de auditoria. Este exercício foi exclusivamente educativo.
 
@@ -216,7 +216,7 @@ bash -n /home/user/flag_hunt.sh
 - A ausência de mensagens após `bash -n` indicou que não foram encontrados erros de sintaxe.
 - O script executou e encontrou uma correspondência, mas algumas tentativas de leitura de logs retornaram `Permission denied`.
 
-O laboratório orientava executar a busca com privilégios administrativos para acessar arquivos protegidos. Após conferência do script, foi utilizado:
+O laboratório orientava executar a busca com privilégios administrativos para acessar arquivos protegidos. Conferi o script e executei o comando:
 
 ```bash
 sudo /home/user/flag_hunt.sh
@@ -228,7 +228,7 @@ O segundo teste concluiu sem os erros anteriores de acesso e apontou o arquivo r
 
 ### 6.4 Investigação do arquivo identificado
 
-Para examinar o arquivo apontado pela busca e facilitar a análise da evidência, foi utilizado:
+Para examinar o arquivo apontado pela busca, usei:
 
 ```bash
 sudo cat -n /var/log/<arquivo-identificado>.log

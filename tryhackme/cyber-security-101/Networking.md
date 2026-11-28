@@ -67,7 +67,7 @@ Na questão da sala *Nmap: The Basics*, foi analisado o alvo `192.168.0.1/27`:
 
 ## 3. Protocolos seguros
 
-Na sala *Networking Secure Protocols*, estudou-se a finalidade de protocolos que protegem dados em trânsito.
+Na sala *Networking Secure Protocols*, estudei como os protocolos protegem dados em trânsito.
 
 | Tema | Entendimento construído |
 |---|---|
@@ -81,7 +81,7 @@ Na sala *Networking Secure Protocols*, estudou-se a finalidade de protocolos que
 
 ### 3.1 Exercício com tráfego TLS no Wireshark
 
-Na análise de uma captura de laboratório, foi utilizado um arquivo de registro de chaves TLS (`ssl-key.log`) configurado no Wireshark para permitir a interpretação de tráfego HTTPS de teste.
+Usei o arquivo de chaves TLS (`ssl-key.log`) fornecido pelo laboratório para interpretar a captura HTTPS de teste no Wireshark.
 
 **Lição técnica:** uma captura criptografada, sozinha, normalmente não expõe o conteúdo de aplicação. A descriptografia naquele exercício só foi possível porque o laboratório forneceu material de chaves apropriado. Isso não representa capacidade de descriptografar arbitrariamente sessões TLS de terceiros.
 
@@ -89,7 +89,7 @@ Na análise de uma captura de laboratório, foi utilizado um arquivo de registro
 
 ## 4. Análise de pacotes com Wireshark
 
-Na sala *Wireshark: The Basics*, o foco foi a interface gráfica e a inspeção estruturada de pacotes.
+Na sala *Wireshark: The Basics*, pratiquei a navegação na interface e a inspeção estruturada de pacotes.
 
 ### 4.1 Funcionalidades estudadas
 
@@ -105,8 +105,8 @@ Na sala *Wireshark: The Basics*, o foco foi a interface gráfica e a inspeção 
 
 - Uma captura de exercícios apresentou **58.620 pacotes**.
 - A aplicação do filtro de exibição `http` reduziu o conjunto mostrado a **1.089 pacotes** (aproximadamente 1,9%).
-- Foram analisados campos HTTP, IPv4, TCP, conteúdo de aplicação e metadados dos quadros (*frames*).
-- Na inspeção de um pacote HTTP, foi identificado **TTL 47** e **payload TCP de 424 bytes**.
+- Analisei campos HTTP, IPv4 e TCP, além do conteúdo de aplicação e dos metadados dos quadros (*frames*).
+- Em um pacote HTTP, identifiquei **TTL 47** e **payload TCP de 424 bytes**.
 - Inspecionei objetos de uma conversa HTTP com as funções de acompanhamento de fluxo e exportação.
 
 ### 4.3 Método de análise
@@ -231,7 +231,7 @@ Opções revistas na sala:
 
 ## 6. Reconhecimento e varredura com Nmap
 
-Na sala *Nmap: The Basics*, foram vistos descoberta de hosts, varreduras TCP/UDP, versões de serviços, modelos de timing e formatos de saída.
+Na sala *Nmap: The Basics*, estudei descoberta de hosts, varreduras TCP e UDP, identificação de versões de serviços, temporização e formatos de saída.
 
 ### 6.1 Métodos de varredura
 

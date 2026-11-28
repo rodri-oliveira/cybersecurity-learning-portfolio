@@ -147,7 +147,7 @@ exiftool letter-image.jpg
 | GPS Longitude | 0° 5' 38.73" W |
 | Image Size | 1200 × 800 |
 
-As coordenadas foram consultadas no Google Maps, permitindo identificar **Milk Street, Londres, Reino Unido**, nas proximidades de Cheapside.
+Consultei as coordenadas no Google Maps e identifiquei **Milk Street, Londres, Reino Unido**, nas proximidades de Cheapside.
 
 **Conclusão:** a análise demonstrou como metadados de documentos e imagens podem revelar informações sobre autoria declarada, equipamento e localização. A presença de histórico de edição e datas divergentes reforça a necessidade de validar a origem e a integridade dos metadados antes de formular conclusões definitivas.
 
@@ -161,7 +161,7 @@ Um evento representa uma atividade registrada; um alerta sinaliza uma atividade 
 - **False Positive:** indicação de ameaça que não se confirma.
 - **Severidade:** Low, Medium, High e Critical, conforme impacto e contexto.
 
-Foram estudadas infecções por malware, violações de segurança, vazamentos de dados, ataques internos e negação de serviço (DoS).
+Estudei infecções por malware, violações de segurança, vazamentos de dados, ataques internos e negação de serviço (DoS).
 
 ### Processo de resposta
 
@@ -190,7 +190,7 @@ O cenário simulou um e-mail com anexo malicioso. A análise inicial revelou:
 | Vetor de ameaça | Email Attachment |
 | Engenharia social | Pretexto de pagamento salarial |
 
-A divergência entre o mês do assunto (novembro) e o mês mencionado no corpo (abril) foi identificada como sinal de alerta. O endereço exibido e o nome do remetente não comprovam a identidade real de quem enviou a mensagem.
+Identifiquei como sinal de alerta a divergência entre o mês do assunto (novembro) e o mês mencionado no corpo (abril). O endereço exibido e o nome do remetente não comprovam a identidade real de quem enviou a mensagem.
 
 No ambiente simulado, o download do anexo disparou a mensagem **Malware detected on the host!**. A opção **Take Actions** abriu a investigação dos dispositivos que possuíam o arquivo.
 
@@ -267,7 +267,7 @@ grep "GET /contact" access.log
 - `"GET /contact"`: padrão contendo método HTTP e caminho solicitado.
 - `access.log`: arquivo de registros analisado.
 
-Foram retornados nove registros. Comparando os timestamps, o mais recente foi:
+O filtro retornou nove registros. Comparei os horários e identifiquei o mais recente:
 
 ```text
 10.0.0.1 - - [06/Jun/2024:13:54:44] "GET /contact HTTP/1.1" 500
@@ -283,7 +283,7 @@ grep "172.16.0.1" access.log | grep "POST"
 - `|` (pipe): envia a saída do primeiro comando ao segundo.
 - Segundo `grep`: seleciona linhas que contêm POST.
 
-Foram retornados dez registros. O mais recente foi:
+O filtro retornou dez registros. Identifiquei o mais recente:
 
 ```text
 172.16.0.1 - - [06/Jun/2024:13:55:44] "POST /contact HTTP/1.1" 500

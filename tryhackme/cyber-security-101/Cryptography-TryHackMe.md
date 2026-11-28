@@ -65,14 +65,14 @@ john --format=raw-sha1 --wordlist=/usr/share/wordlists/rockyou.txt ~/John-the-Ri
 john --format=raw-sha256 --wordlist=/usr/share/wordlists/rockyou.txt ~/John-the-Ripper-The-Basics/Task04/hash3.txt
 ```
 
-O quarto hash foi analisado como SHA-512 simples:
+Analisei o quarto hash como SHA-512 simples:
 
 ```bash
 john --format=raw-sha512 --wordlist=/usr/share/wordlists/rockyou.txt ~/John-the-Ripper-The-Basics/Task04/hash4.txt
 john --show --format=raw-sha512 ~/John-the-Ripper-The-Basics/Task04/hash4.txt
 ```
 
-**Limitação:** o dicionário foi percorrido sem correspondência (`0 password hashes cracked, 1 left`). Uma tentativa com regras foi interrompida. **Não há evidência de recuperação do quarto hash**; portanto, não é apresentado como concluído.
+**Limitação:** percorri o dicionário sem encontrar uma correspondência (`0 password hashes cracked, 1 left`). Interrompi a tentativa com regras e deixei o quarto hash em aberto.
 
 ### Task 5 — Windows Authentication Hashes
 
@@ -94,7 +94,7 @@ john --format=sha512crypt --wordlist=/usr/share/wordlists/rockyou.txt ~/John-the
 john --show --format=sha512crypt ~/John-the-Ripper-The-Basics/Task06/unshadowed.txt
 ```
 
-**Resultado:** uma senha de laboratório recuperada (`1g`); 5.000 iterações informadas pelo John. A senha foi omitida.
+**Resultado:** uma senha de laboratório recuperada (`1g`); 5.000 iterações informadas pelo John. Omiti a senha.
 
 ### Task 7 — Single Crack Mode
 
