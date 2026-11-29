@@ -8,6 +8,7 @@ Aqui registro meus laboratórios educacionais da trilha SOC Level 1 do TryHackMe
 | 003 | [Humans as Attack Vectors](case-studies/SOC-L1-003-Humans-as-Attack-Vectors.md) | Engenharia social, phishing, contenção e políticas de segurança | Simulação guiada e decisões individuais |
 | 004 | [Systems as Attack Vectors](case-studies/SOC-L1-004-Systems-as-Attack-Vectors.md) | Vulnerabilidades, configurações inseguras, cadeia de suprimentos e remediação | Simulação guiada e decisões individuais |
 | 005 | [SOC L1 Alert Triage](case-studies/SOC-L1-005-Alert-Triage.md) | Priorização, análise contextual, veredito e encerramento | Simulação guiada e revisão conceitual |
+| 006 | [SOC L1 Alert Reporting](case-studies/SOC-L1-006-Alert-Reporting.md) | Cinco Ws, phishing, árvore de processos, escalonamento e comunicação | Simulação guiada e interpretação individual |
 
 ## Padrão
 

@@ -25,6 +25,7 @@ Nestes relatos, descrevo o que estudei, o que testei em laboratório e o que apr
 | [Humans as Attack Vectors](tryhackme/soc-level-1/case-studies/SOC-L1-003-Humans-as-Attack-Vectors.md) | SOC Level 1, engenharia social, triagem e mitigação |
 | [Systems as Attack Vectors](tryhackme/soc-level-1/case-studies/SOC-L1-004-Systems-as-Attack-Vectors.md) | SOC Level 1, vulnerabilidades, análise de risco e remediação |
 | [SOC L1 Alert Triage](tryhackme/soc-level-1/case-studies/SOC-L1-005-Alert-Triage.md) | SOC Level 1, priorização, classificação e encerramento de alertas |
+| [SOC L1 Alert Reporting](tryhackme/soc-level-1/case-studies/SOC-L1-006-Alert-Reporting.md) | SOC Level 1, cinco Ws, phishing, árvore de processos e escalonamento |
 
 ## Trilhas de estudo
 
