@@ -11,6 +11,7 @@ Aqui registro meus laboratórios educacionais da trilha SOC Level 1 do TryHackMe
 | 006 | [SOC L1 Alert Reporting](case-studies/SOC-L1-006-Alert-Reporting.md) | Cinco Ws, phishing, árvore de processos, escalonamento e comunicação | Simulação guiada e interpretação individual |
 | 007 | [SOC Workbooks and Lookups](case-studies/SOC-L1-007-Workbooks-and-Lookups.md) | Inventários, diagramas de rede, enriquecimento e construção de workbooks | Simulação guiada e interpretação individual |
 | 008 | [SOC Metrics and Objectives](case-studies/SOC-L1-008-Metrics-and-Objectives.md) | Indicadores, SLA, tempos de triagem e melhoria operacional | Estudo conceitual e simulação guiada |
+| 009 | [Introduction to EDR](case-studies/SOC-L1-009-Introduction-to-EDR.md) | Telemetria, processos, inteligência de ameaças e resposta | Simulação guiada e revisão conceitual |
 
 ## Workbooks de consulta
 
