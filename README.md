@@ -29,6 +29,7 @@ Nestes relatos, descrevo o que estudei, o que testei em laboratório e o que apr
 | [SOC Workbooks and Lookups](tryhackme/soc-level-1/case-studies/SOC-L1-007-Workbooks-and-Lookups.md) | SOC Level 1, enriquecimento, redes e guias de investigação |
 | [SOC Metrics and Objectives](tryhackme/soc-level-1/case-studies/SOC-L1-008-Metrics-and-Objectives.md) | SOC Level 1, métricas, SLA e melhoria operacional |
 | [Introduction to EDR](tryhackme/soc-level-1/case-studies/SOC-L1-009-Introduction-to-EDR.md) | SOC Level 1, telemetria, árvores de processos e resposta em endpoints |
+| [Splunk — VPN Log Analysis](tryhackme/soc-level-1/case-studies/SOC-L1-010-Splunk-VPN-Log-Analysis.md) | SOC Level 1, SIEM, ingestão e investigação de logs VPN com SPL |
 
 ## Manual de investigação SOC L1
 
@@ -50,7 +51,7 @@ Nestes relatos, descrevo o que estudei, o que testei em laboratório e o que apr
 - Documentação de evidências e interpretação inicial de eventos.
 - Fundamentos de detecção e resposta a incidentes.
 
-**SIEM e EDR:** fundamentos e exercícios em interfaces simuladas; pretendo aprofundar a prática em ferramentas reais de laboratório. **SOAR:** objetivo de estudo futuro.
+**SIEM e EDR:** fundamentos, exercícios guiados e prática de ingestão e consultas SPL no Splunk em laboratório. **SOAR:** objetivo de estudo futuro.
 
 Utilizo o [modelo de relatório técnico](TEMPLATE-RELATORIO.md) para fundamentos e o [modelo de investigação SOC](tryhackme/soc-level-1/TEMPLATE-INVESTIGATION.md) para estudos de caso. Sigo também a [convenção de commits](docs/COMMITS.md).
 
