@@ -31,6 +31,7 @@ Nestes relatos, descrevo o que estudei, o que testei em laboratório e o que apr
 | [Introduction to EDR](tryhackme/soc-level-1/case-studies/SOC-L1-009-Introduction-to-EDR.md) | SOC Level 1, telemetria, árvores de processos e resposta em endpoints |
 | [Splunk — VPN Log Analysis](tryhackme/soc-level-1/case-studies/SOC-L1-010-Splunk-VPN-Log-Analysis.md) | SOC Level 1, SIEM, ingestão e investigação de logs VPN com SPL |
 | [Elastic Stack — VPN Investigation](tryhackme/soc-level-1/case-studies/SOC-L1-011-Elastic-Stack-VPN-Investigation.md) | SOC Level 1, KQL, análise de anomalias, força bruta e acesso após desligamento |
+| [Introduction to SOAR](tryhackme/soc-level-1/case-studies/SOC-L1-012-Introduction-to-SOAR.md) | SOC Level 1, orquestração, automação, playbooks e inteligência de ameaças |
 
 ## Manual de investigação SOC L1
 
@@ -52,7 +53,7 @@ Nestes relatos, descrevo o que estudei, o que testei em laboratório e o que apr
 - Documentação de evidências e interpretação inicial de eventos.
 - Fundamentos de detecção e resposta a incidentes.
 
-**SIEM e EDR:** fundamentos, exercícios guiados e prática de ingestão e consultas SPL no Splunk, análise de registros com KQL e visualizações no Kibana em laboratório. **SOAR:** objetivo de estudo futuro.
+**SIEM e EDR:** fundamentos, exercícios guiados e prática de ingestão e consultas SPL no Splunk, análise de registros com KQL e visualizações no Kibana em laboratório. **SOAR:** fundamentos de orquestração, automação e resposta, interpretação de playbooks e configuração de fluxos em simulador educacional.
 
 Utilizo o [modelo de relatório técnico](TEMPLATE-RELATORIO.md) para fundamentos e o [modelo de investigação SOC](tryhackme/soc-level-1/TEMPLATE-INVESTIGATION.md) para estudos de caso. Sigo também a [convenção de commits](docs/COMMITS.md).
 
