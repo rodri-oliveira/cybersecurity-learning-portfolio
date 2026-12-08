@@ -14,6 +14,7 @@ Aqui registro meus laboratórios educacionais da trilha SOC Level 1 do TryHackMe
 | 009 | [Introduction to EDR](case-studies/SOC-L1-009-Introduction-to-EDR.md) | Telemetria, processos, inteligência de ameaças e resposta | Simulação guiada e revisão conceitual |
 | 010 | [Splunk — VPN Log Analysis](case-studies/SOC-L1-010-Splunk-VPN-Log-Analysis.md) | Ingestão, indexação, SPL e análise de logs VPN | Laboratório guiado |
 | 011 | [Elastic Stack — VPN Investigation](case-studies/SOC-L1-011-Elastic-Stack-VPN-Investigation.md) | KQL, agregações, análise temporal, força bruta e acesso após desligamento | Laboratório guiado |
+| 012 | [Introduction to SOAR](case-studies/SOC-L1-012-Introduction-to-SOAR.md) | Orquestração, automação, playbooks, validação humana e inteligência de ameaças | Simulação guiada e revisão conceitual |
 
 ## Workbooks de consulta
 
